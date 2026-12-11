@@ -1,0 +1,48 @@
+:PROPERTIES:
+:ID:       bc50c1c7-791a-44a4-a7ed-e3cb9e4e932d
+:END:
+#+title: Norms-for-Linear-Algebra
+
+Norms
+
+The most common way to measure the magnitude of a vector
+\[
+\mathbf{x} = (x_1, \dots, x_n),
+\]
+whose entries are real or complex numbers, is to use the **Euclidean norm (2-norm)**. It is defined as
+
+\[
+\|\mathbf{x}\|_2
+=
+\left(
+\sum_{i=1}^{n} |x_i|^2
+\right)^{1/2}.
+\]
+
+However, when working with PageRank or Markov chains, it is more natural to use the following **1-norm**:
+
+\begin{equation*}
+\|\mathbf{x} \|_1 = \sum_{i=1}^n |x_i|.
+\end{equation*}
+
+This is because if \(\mathbf{p}\) is a PageRank (that is, probability) vector,
+meaning that it is a nonnegative vector whose components sum to \(1\), then
+
+\[
+\|\mathbf{p}\|_1 = 1.
+\]
+
+In some cases, the **\(\infty\)-norm** is also used:
+
+\begin{equation*}
+\|\mathbf{x}\|_\infty = \max_i |x_i|.
+\end{equation*}
+
+Note that every norm satisfies the following properties:
+
+- \(\|\mathbf{x}\| \geq 0\), with equality if and only if \(\mathbf{x} = \mathbf{0}\).
+- \(\|\alpha\mathbf{x}\| = |\alpha|\,\|\mathbf{x}\|\) for any scalar \(\alpha\).
+- \(\|\mathbf{x}+\mathbf{y}\| \leq \|\mathbf{x}\|+\|\mathbf{y}\|\) (the triangle inequality).
+
+
+- [[id:fc0a0b2e-9ddd-48ce-8ab2-5879abdcd228][induced-matrix-norm]]

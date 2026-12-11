@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       633e05d7-e509-4c50-815d-6638b8bc1db7
+:END:
+#+title: Jacobians
+
+
+- [[id:7dd97998-64e7-4e24-bac3-8c3e18d6eb91][Chain-rule-for-Jacobians]]

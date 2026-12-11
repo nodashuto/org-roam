@@ -1,0 +1,47 @@
+:PROPERTIES:
+:ID:       fc0a0b2e-9ddd-48ce-8ab2-5879abdcd228
+:END:
+#+title: induced-matrix-norm
+
+
+For each vector norm, a corresponding **induced matrix norm** can be defined.
+
+Let \(\mathbf{A}\) be an \(m\times n\) matrix, let \(\mathbf{x}\) be an \(n\times 1\) vector, and let \(\|\ast\|_\star\) denote some vector norm. The corresponding induced matrix norm is defined by
+
+\begin{equation*}
+\|\mathbf{A}\|_\star
+=
+\max_{\|\mathbf{x}\|_\star=1}
+\|\mathbf{Ax}\|_\star.
+\end{equation*}
+
+Thus, the induced matrix norms corresponding to the \(1\)-, \(2\)-, and \(\infty\)-vector norms are given by
+
+- \[
+  \|\mathbf{A}\|_1
+  =
+  \max_j \sum_i |a_{ij}|
+  \]
+  which is the **maximum absolute column sum**.
+
+- \[
+  \|\mathbf{A}\|_2
+  =
+  \sqrt{\lambda_{\max}(\mathbf{A}^T\mathbf{A})},
+  \]
+  where \(\lambda_{\max}(\mathbf{A}^T\mathbf{A})\) is the largest eigenvalue of \(\mathbf{A}^T\mathbf{A}\).  
+  If \(\mathbf{A}\) is a complex matrix, the conjugate transpose should be used instead of the transpose.
+
+- \[
+  \|\mathbf{A}\|_\infty
+  =
+  \max_i \sum_j |a_{ij}|
+  \]
+  which is the **maximum absolute row sum**.
+
+For more details on these properties, see:
+
+Carl D. Meyer, *Matrix Analysis and Applied Linear Algebra*, SIAM, Philadelphia, 2000.
+
+
+- [[id:beadb5aa-c22d-4595-9e26-a1f99ebf5daa][Rayleigh-quotient]]

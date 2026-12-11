@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID:       1c0995bb-4e21-4439-9de2-320ea7aafa63
+:END:
+#+title: org-mode
+
+
+
+[[id:7b21b967-4ed3-4661-9632-3bd064120d1a][org-roam]]
+
+* Display math in org-mode
+
+
+The equation is \(E = mc^2\).
+
+Then use ~C-c C-x C-l~ (org-toggle-latex-fragment) to render it.

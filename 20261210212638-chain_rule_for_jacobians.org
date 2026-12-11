@@ -1,0 +1,33 @@
+:PROPERTIES:
+:ID:       7dd97998-64e7-4e24-bac3-8c3e18d6eb91
+:END:
+#+title: Chain-rule-for-Jacobians
+
+- [[id:633e05d7-e509-4c50-815d-6638b8bc1db7][Jacobians]]
+
+Chain rule for Jacobians
+
+The Jacobian of the composition of functions is the composition of the Jacobians.
+
+Jacobians have their own extension of the chain rule,
+where th product becomes a matrix multiplication: 
+
+\begin{equation}                        
+\partial(f \circ g)(x) = \partial f(h) \partial g(x)                
+\end{equation}
+
+where \(h=g(x)\).
+
+This is the cornerstone of any automatic differentiation framework,
+since all program to be differentiated are combination of specific primitives.
+
+
+\begin{equation}                        
+f \colon R^p \to R^m
+\end{equation}
+
+
+
+
+- https://x.com/alfcnz/status/2130959134623211794
+

@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID:       7dd97998-64e7-4e24-bac3-8c3e18d6eb91
+:END:
+#+title: Chain-rule-for-Jacobians
+
+Chain rule for Jacobians
+
+Jacobians have their own extension of the chain rule,
+where
+
+\begin{equation}                        
+x=\sqrt{b}                              
+\end{equation}
