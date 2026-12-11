@@ -1,0 +1,67 @@
+:PROPERTIES:
+:ID:       0dc3517c-80fd-42f1-9d90-150f8010fa28
+:END:
+#+title: eigenvalues and eigenvectors
+- [[id:c94ebea9-a668-4018-bf89-d1f67471ad6b][Linear Algebra]]
+
+* eigenvalues and eigenvectors
+
+For any matrix \( \mathbf{A} \in \mathbb{C}^{n \times n} \), a scalar \( \lambda \) and a vector \( \mathbf{x} \in \mathbb{C}^{n} \), \( \mathbf{x} \neq \mathbf{0} \), satisfying
+
+\[
+\mathbf{Ax} = \lambda \mathbf{x}
+\]
+
+are called an **eigenvalue** and an **eigenvector** of \( \mathbf{A} \), respectively.
+
+A column vector \( \mathbf{y} \) satisfying
+
+\[
+\mathbf{y}^{T}\mathbf{A} = \lambda \mathbf{y}^{T}
+\]
+
+is called a **left eigenvector** of \( \mathbf{A} \).
+
+The set of distinct eigenvalues of \( \mathbf{A} \), denoted by
+
+\[
+\sigma(\mathbf{A}),
+\]
+
+is called the **spectrum** of \( \mathbf{A} \).
+
+The **spectral radius** of \( \mathbf{A} \) is defined as the nonnegative real number
+
+\[
+\rho(\mathbf{A})
+=
+\max_{\lambda \in \sigma(\mathbf{A})} |\lambda|.
+\]
+
+In the complex plane, the circle centered at the origin with radius \( \rho(\mathbf{A}) \) is called the **spectral circle**.
+
+It is easy to verify that, for any matrix norm,
+
+\[
+\rho(\mathbf{A}) \leq \|\mathbf{A}\|.
+\]
+
+The eigenvalues of \( \mathbf{A} \in \mathbb{C}^{n \times n} \) are the roots of the **characteristic polynomial**
+
+\[
+p(\lambda)
+=
+\det(\mathbf{A} - \lambda \mathbf{I}).
+\]
+
+The degree of \( p(\lambda) \) is \(n\). Therefore, by the fundamental theorem of algebra, \( \mathbf{A} \) has exactly \(n\) eigenvalues when counted with algebraic multiplicity (see: [[id:3f196b60-f753-4d83-a92b-b0d1b38d16a4][Multiplicity of Eigenvalues]]).
+
+Some of these eigenvalues may be complex, and eigenvalues may be repeated.
+
+If \( \mathbf{A} \) is a matrix with only real entries, then the complex conjugate of every complex eigenvalue is also an eigenvalue. That is,
+
+\[
+\lambda \in \sigma(\mathbf{A})
+\quad\Longrightarrow\quad
+\overline{\lambda} \in \sigma(\mathbf{A}).
+\]

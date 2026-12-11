@@ -1,0 +1,72 @@
+:PROPERTIES:
+:ID:       3f196b60-f753-4d83-a92b-b0d1b38d16a4
+:END:
+#+title: Multiplicity of Eigenvalues
+
+
+- [[id:0dc3517c-80fd-42f1-9d90-150f8010fa28][eigenvalues and eigenvectors]]
+
+* Algebraic Multiplicity
+
+The **algebraic multiplicity** of an eigenvalue \( \lambda \) of a matrix \( \mathbf{A} \) is the multiplicity of \( \lambda \) as a root of the characteristic polynomial.
+
+For example, suppose that \( \lambda_d \) is a double root of
+
+\[
+p(\lambda) = \det(\mathbf{A} - \lambda \mathbf{I}).
+\]
+
+Then the algebraic multiplicity of \( \lambda_d \) is \(2\), which can be written as
+
+\[
+\operatorname{alg\,mult}_{\mathbf{A}}(\lambda_d) = 2.
+\]
+
+If
+
+\[
+\operatorname{alg\,mult}_{\mathbf{A}}(\lambda) = 1,
+\]
+
+then \( \lambda \) is called a **simple eigenvalue**.
+
+* Geometric Multiplicity
+
+The **geometric multiplicity** of an eigenvalue \( \lambda \) of a matrix \( \mathbf{A} \) is the dimension of the eigenspace associated with \( \lambda \).
+
+We denote the geometric multiplicity by
+
+\[
+\operatorname{geo\,mult}_{\mathbf{A}}(\lambda).
+\]
+
+More precisely,
+
+\[
+\operatorname{geo\,mult}_{\mathbf{A}}(\lambda)
+=
+\dim N(\mathbf{A} - \lambda \mathbf{I}),
+\]
+
+where \( N(\ast) \) denotes the **null space**, or **kernel**, of a matrix.
+
+The geometric multiplicity of an eigenvalue is always less than or equal to its algebraic multiplicity:
+
+\[
+\operatorname{geo\,mult}_{\mathbf{A}}(\lambda)
+\leq
+\operatorname{alg\,mult}_{\mathbf{A}}(\lambda).
+\]
+
+If
+
+\[
+\operatorname{geo\,mult}_{\mathbf{A}}(\lambda)
+=
+\operatorname{alg\,mult}_{\mathbf{A}}(\lambda),
+\]
+
+then \( \lambda \) is called a **semisimple eigenvalue**.
+
+- [[id:05770e71-0b14-4e27-ae8e-16826c98a9a6][Examples of Semisimple Matrices]]
+- [[id:5feec347-10c3-450f-bd70-7a3163eeda69][Semisimple Eigenvalues and Jordan Blocks]]

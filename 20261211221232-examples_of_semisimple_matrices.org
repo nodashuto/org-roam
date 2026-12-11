@@ -1,0 +1,158 @@
+:PROPERTIES:
+:ID:       05770e71-0b14-4e27-ae8e-16826c98a9a6
+:END:
+#+title: Examples of Semisimple Matrices
+
+[[id:3f196b60-f753-4d83-a92b-b0d1b38d16a4][Multiplicity of Eigenvalues]]
+
+* Example 1: Semisimple Eigenvalue
+
+Consider
+
+\begin{equation*}
+A =
+\begin{pmatrix}
+2 & 0\\
+0 & 2
+\end{pmatrix}.
+\end{equation*}
+
+The characteristic polynomial is
+
+\begin{equation*}
+\det(A-\mu I)=(2-\mu)^2.
+\end{equation*}
+
+Therefore, the eigenvalue \(2\) has algebraic multiplicity \(2\).
+
+Now,
+
+\begin{equation*}
+A-2I =
+\begin{pmatrix}
+0&0\\
+0&0
+\end{pmatrix},
+\end{equation*}
+
+so
+
+\begin{equation*}
+N(A-2I)=\mathbb{R}^2.
+\end{equation*}
+
+Hence,
+
+\begin{equation*}
+\dim N(A-2I)=2.
+\end{equation*}
+
+Thus,
+
+\begin{equation*}
+\operatorname{algmult}(2)
+=
+\operatorname{geomult}(2)
+=
+2.
+\end{equation*}
+
+Therefore, \(2\) is a *semisimple eigenvalue*.
+
+There are two linearly independent eigenvectors, for example,
+
+\begin{equation*}
+\begin{pmatrix}1\\0\end{pmatrix},
+\qquad
+\begin{pmatrix}0\\1\end{pmatrix}.
+\end{equation*}
+
+The matrix is already diagonal, so there is no nontrivial Jordan block.
+
+* Example 2: Non-Semisimple Eigenvalue
+
+Consider
+
+\begin{equation*}
+B =
+\begin{pmatrix}
+2 & 1\\
+0 & 2
+\end{pmatrix}.
+\end{equation*}
+
+The characteristic polynomial is
+
+\begin{equation*}
+\det(B-\mu I)=(2-\mu)^2.
+\end{equation*}
+
+Therefore, the eigenvalue \(2\) again has algebraic multiplicity \(2\).
+
+However,
+
+\begin{equation*}
+B-2I =
+\begin{pmatrix}
+0&1\\
+0&0
+\end{pmatrix}.
+\end{equation*}
+
+For an eigenvector \(\mathbf{x}=(x_1,x_2)^T\),
+
+\begin{equation*}
+(B-2I)\mathbf{x}
+=
+\begin{pmatrix}
+x_2\\
+0
+\end{pmatrix}
+=
+\begin{pmatrix}
+0\\
+0
+\end{pmatrix}.
+\end{equation*}
+
+Therefore,
+
+\begin{equation*}
+x_2=0,
+\end{equation*}
+
+and
+
+\begin{equation*}
+N(B-2I)
+=
+\operatorname{span}
+\left\{
+\begin{pmatrix}1\\0\end{pmatrix}
+\right\}.
+\end{equation*}
+
+Thus,
+
+\begin{equation*}
+\dim N(B-2I)=1.
+\end{equation*}
+
+Consequently,
+
+\begin{equation*}
+\operatorname{algmult}(2)=2
+\neq
+1=\operatorname{geomult}(2).
+\end{equation*}
+
+Therefore, \(2\) is *not semisimple*.
+
+The matrix contains the nontrivial Jordan block
+
+\begin{equation*}
+\begin{pmatrix}
+2&1\\
+0&2
+\end{pmatrix}.
+\end{equation*}

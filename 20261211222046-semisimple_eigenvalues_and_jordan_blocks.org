@@ -1,0 +1,46 @@
+:PROPERTIES:
+:ID:       5feec347-10c3-450f-bd70-7a3163eeda69
+:END:
+#+title: Semisimple Eigenvalues and Jordan Blocks
+
+- [[id:3f196b60-f753-4d83-a92b-b0d1b38d16a4][Multiplicity of Eigenvalues]]
+  
+* Semisimple Eigenvalues and Jordan Blocks
+
+For an eigenvalue \( \lambda \),
+
+\begin{equation*}
+\lambda \text{ is semisimple}
+\iff
+\text{all Jordan blocks for } \lambda \text{ are trivial } (1\times1).
+\end{equation*}
+
+In other words, semisimplicity means that there are **no nontrivial Jordan blocks** associated with \( \lambda \).
+
+**Example: semisimple**
+
+\begin{equation*}
+J =
+\begin{pmatrix}
+\lambda & 0 & 0 \\
+0 & \lambda & 0 \\
+0 & 0 & \mu
+\end{pmatrix}
+\end{equation*}
+
+The Jordan blocks for \( \lambda \) are all \(1\times1\), so \( \lambda \) is semisimple.
+
+**Example: not semisimple**
+
+\begin{equation*}
+J =
+\begin{pmatrix}
+\lambda & 1 & 0 \\
+0 & \lambda & 0 \\
+0 & 0 & \mu
+\end{pmatrix}
+\end{equation*}
+
+Here \( \lambda \) has a \(2\times2\) Jordan block. Therefore, \( \lambda \) is *not* semisimple.
+
+*Note:* A "trivial Jordan block" means a \(1\times1\) Jordan block. It does not mean that the eigenvalue itself must be \(0\) or \(1\).

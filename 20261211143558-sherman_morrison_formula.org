@@ -3,7 +3,7 @@
 :END:
 #+title: Sherman-Morrison Formula
 
-- [[id:0d94c696-fcca-48be-8b83-b127456ac566][Linear System]]
+
 
 * Sherman–Morrison Rank-One Update Formula
 
@@ -49,7 +49,7 @@ is invertible if and only if
 
 In this case,
 
-\[
+\begin{equation*}
 \left( \mathbf{A}+\mathbf{cd}^{T }\right)^{-1}
 =
 \mathbf{A}^{-1}
@@ -58,8 +58,8 @@ In this case,
 \mathbf{A}^{-1}\mathbf{c}\mathbf{d}^{T}\mathbf{A}^{-1}
 }{
 1+\mathbf{d}^{T}\mathbf{A}^{-1}\mathbf{c}
-}.
-\]
+} 
+\end{equation*}
 
 Here, \( \mathbf{cd}^{T} \) is the **outer product** of the two vectors \( \mathbf{c} \) and \( \mathbf{d} \). Since it is the product of an \(n\times1\) vector and a \(1\times n\) vector, \( \mathbf{cd}^{T} \) is an \(n\times n\) matrix of rank at most one.
 

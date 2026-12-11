@@ -1,0 +1,11 @@
+:PROPERTIES:
+:ID:       2eb93234-714a-411d-b8ac-f13c82ecb34f
+:END:
+#+title: org-roam-ui
+- [[id:7b21b967-4ed3-4661-9632-3bd064120d1a][org-roam]]
+
+- https://github.com/org-roam/org-roam-ui
+
+- http://127.0.0.1:35901/
+
+Use ~M-x org-roam-ui-mode RET~ to enable the global mode. It will start a web server on http://127.0.0.1:35901/ and connect to it via a WebSocket for real-time updates.

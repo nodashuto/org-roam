@@ -1,0 +1,63 @@
+:PROPERTIES:
+:ID:       c54ed4fa-2576-4506-8633-ddefcdad3668
+:END:
+#+title: Index of an Eigenvalue
+
+- [[id:0dc3517c-80fd-42f1-9d90-150f8010fa28][eigenvalues and eigenvectors]]
+
+
+
+* Index of an Eigenvalue
+
+The **index of an eigenvalue** \( \lambda \in \sigma(\mathbf{A}) \) is defined as the smallest positive integer \( k \) such that
+
+\[
+\operatorname{rank}\left((\mathbf{A}-\lambda\mathbf{I})^k\right)
+=
+\operatorname{rank}\left((\mathbf{A}-\lambda\mathbf{I})^{k+1}\right).
+\]
+
+If \( \lambda \notin \sigma(\mathbf{A}) \), then its index is defined to be zero:
+
+\[
+\operatorname{index}(\lambda)=0.
+\]
+
+There are several equivalent ways to characterize the index. For \( \lambda \in \sigma(\mathbf{A}) \), where \( \mathbf{A} \in \mathbb{C}^{n\times n} \), let
+
+\[
+k=\operatorname{index}(\lambda).
+\]
+
+Then \(k\) is the smallest positive integer satisfying any of the following equivalent conditions:
+
+- \[
+  R\left((\mathbf{A}-\lambda\mathbf{I})^k\right)
+  =
+  R\left((\mathbf{A}-\lambda\mathbf{I})^{k+1}\right),
+  \]
+  where \(R(\ast)\) denotes the *range* (column space) of a matrix.
+
+- \[
+  N\left((\mathbf{A}-\lambda\mathbf{I})^k\right)
+  =
+  N\left((\mathbf{A}-\lambda\mathbf{I})^{k+1}\right),
+  \]
+  where \(N(\ast)\) denotes the *null space* (kernel) of a matrix.
+
+- \[
+  R\left((\mathbf{A}-\lambda\mathbf{I})^k\right)
+  \cap
+  N\left((\mathbf{A}-\lambda\mathbf{I})^k\right)
+  =
+  \{\mathbf{0}\}.
+  \]
+
+- \[
+  \mathbb{C}^n
+  =
+  R\left((\mathbf{A}-\lambda\mathbf{I})^k\right)
+  \oplus
+  N\left((\mathbf{A}-\lambda\mathbf{I})^k\right),
+  \]
+  where \( \oplus \) denotes a *direct sum*.
