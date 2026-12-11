@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID:       0d94c696-fcca-48be-8b83-b127456ac566
+:END:
+#+title: Linear Systems
+
+
+Let \( \mathbf{A} \in \mathbb{R}^{n \times n} \) be the coefficient matrix of the nonsingular linear system
+
+\[
+\mathbf{Ax} = \mathbf{b}.
+\]
+

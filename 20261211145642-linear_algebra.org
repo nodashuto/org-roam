@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       c94ebea9-a668-4018-bf89-d1f67471ad6b
+:END:
+#+title: Linear Algebra
+
+- [[id:0d94c696-fcca-48be-8b83-b127456ac566][Linear System]]
+
+- [[id:bc50c1c7-791a-44a4-a7ed-e3cb9e4e932d][Norms-for-Linear-Algebra]]

@@ -1,0 +1,70 @@
+:PROPERTIES:
+:ID:       a3b7dcce-be01-45f7-884e-a705c322b534
+:END:
+#+title: Sherman-Morrison Formula
+
+- [[id:0d94c696-fcca-48be-8b83-b127456ac566][Linear System]]
+
+* Sherman–Morrison Rank-One Update Formula
+
+Let \( \mathbf{A} \in \mathbb{R}^{n \times n} \) be the coefficient matrix of the nonsingular [[id:0d94c696-fcca-48be-8b83-b127456ac566][linear system]]
+
+\[
+\mathbf{Ax} = \mathbf{b}.
+\]
+
+Suppose that \( \mathbf{A} \) contains information that needs to be updated. In this case, whenever new information becomes available, we would have to solve the system again.
+
+Instead of recomputing the solution from scratch each time, it is reasonable to try to predict the new solution based on the result from the previous computation.
+
+Theoretically, the solution is always given by
+
+\[
+\mathbf{x} = \mathbf{A}^{-1}\mathbf{b}.
+\]
+
+Therefore, updating the solution of a linear system is equivalent to updating the inverse matrix \( \mathbf{A}^{-1} \).
+
+If the newly updated information can be represented by a rank-one matrix
+
+\[
+\mathbf{cd}^{T},
+\]
+
+where \( \mathbf{c}, \mathbf{d} \in \mathbb{R}^{n \times 1} \), then the following formula can be used to update \( \mathbf{A}^{-1} \).
+
+**Sherman–Morrison Rank-One Update Formula**
+
+Suppose \( \mathbf{A} \in \mathbb{R}^{n \times n} \) is an invertible square matrix and \( \mathbf{c}, \mathbf{d} \in \mathbb{R}^{n} \) are column vectors. Then
+
+\[
+\mathbf{A} + \mathbf{cd}^{T}
+\]
+
+is invertible if and only if
+
+\[
+1 + \mathbf{d}^{T}\mathbf{A}^{-1}\mathbf{c} \neq 0.
+\]
+
+In this case,
+
+\[
+\left( \mathbf{A}+\mathbf{cd}^{T }\right)^{-1}
+=
+\mathbf{A}^{-1}
+-
+\frac{
+\mathbf{A}^{-1}\mathbf{c}\mathbf{d}^{T}\mathbf{A}^{-1}
+}{
+1+\mathbf{d}^{T}\mathbf{A}^{-1}\mathbf{c}
+}.
+\]
+
+Here, \( \mathbf{cd}^{T} \) is the **outer product** of the two vectors \( \mathbf{c} \) and \( \mathbf{d} \). Since it is the product of an \(n\times1\) vector and a \(1\times n\) vector, \( \mathbf{cd}^{T} \) is an \(n\times n\) matrix of rank at most one.
+
+The general form of this formula was published by Bartlett.[fn:1]
+
+**Reference**
+
+[fn:1] Bartlett, Maurice S. (1951). "An Inverse Matrix Adjustment Arising in Discriminant Analysis."
