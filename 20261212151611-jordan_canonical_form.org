@@ -1,0 +1,67 @@
+:PROPERTIES:
+:ID:       637eb409-ec9f-49f0-9806-c04964d90993
+:END:
+#+title: Jordan canonical form
+
+[[id:0dc3517c-80fd-42f1-9d90-150f8010fa28][eigenvalues and eigenvectors]]
+
+* Jordan Blocks, Jordan Segments, and Jordan Canonical Form
+
+For any matrix \( \mathbf{A}_{n\times n} \), the Jordan block associated
+with an eigenvalue \( \lambda \in \sigma(\mathbf{A}) \) is defined as
+
+\begin{equation*}
+\mathbf{J}_\star (\lambda) =
+\begin{pmatrix}
+\lambda & 1 & 0 & \cdots & 0 \\
+0 & \lambda & 1 & \cdots & 0\\
+0 & 0 & \lambda & \ddots & \vdots\\
+\vdots & \vdots & \ddots & \ddots & 1\\
+0 & 0 & \cdots & 0 & \lambda
+\end{pmatrix}.
+\end{equation*}
+
+Furthermore, the Jordan segment \( \mathbf{J}(\lambda) \) associated
+with an eigenvalue \( \lambda \in \sigma(\mathbf{A}) \) is obtained by
+placing Jordan blocks along the diagonal:
+
+\begin{equation*}
+\mathbf{J}(\lambda) =
+\begin{pmatrix}
+\mathbf{J}_1(\lambda) & O & \cdots & O\\
+O & \mathbf{J}_2(\lambda) & \cdots & O\\
+\vdots & \vdots & \ddots & \vdots\\
+O & O & \cdots & \mathbf{J}_t(\lambda)
+\end{pmatrix}.
+\end{equation*}
+
+Here, each \( \mathbf{J}_i(\lambda) \) is a Jordan block.
+
+The Jordan canonical form of \( \mathbf{A} \) is obtained by placing the
+Jordan segments corresponding to each eigenvalue along the diagonal.
+That is, if
+
+\begin{equation*}
+\sigma(\mathbf{A})
+=
+\{ \lambda_1, \lambda_2, \dots, \lambda_s \},
+\end{equation*}
+
+then the Jordan canonical form of \( \mathbf{A} \) is given by
+
+\begin{equation*}
+\mathbf{J} =
+\begin{pmatrix}
+\mathbf{J}(\lambda_1) & O & \cdots & O\\
+O & \mathbf{J}(\lambda_2) & \cdots & O\\
+\vdots & \vdots & \ddots & \vdots\\
+O & O & \cdots & \mathbf{J}(\lambda_s)
+\end{pmatrix}.
+\end{equation*}
+
+There is only one Jordan segment for each eigenvalue, but each segment
+can contain several Jordan blocks of different sizes.
+
+The formulas determining the sizes and numbers of the Jordan blocks are
+given by the complete description of the Jordan canonical form in the
+Jordan canonical form theorem.
