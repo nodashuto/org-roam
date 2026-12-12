@@ -1,0 +1,30 @@
+:PROPERTIES:
+:ID:       cee6564d-7494-4b98-a52d-1b2f2b301b4a
+:END:
+#+title: Diagonalizability
+
+An important consequence of [[id:ca03a5b4-b779-452b-b85b-05e13530c94c][Jordan canonical form theorem]] is the following characterization of the diagonalizability of a square matrix.
+
+* Diagonalizability
+
+For \( \mathbf{A} \in \mathbb{C}^{n\times n} \), the following conditions are equivalent:
+
+- \( \mathbf{A} \) is similar to a diagonal matrix; equivalently, its Jordan canonical form \( \mathbf{J} \) is diagonal, meaning that all Jordan blocks are \(1\times1\).
+
+- For every \( \lambda \in \sigma(\mathbf{A}) \), the [[id:c54ed4fa-2576-4506-8633-ddefcdad3668][index]] of \( \lambda \)
+  
+  \begin{equation*}
+  \operatorname{index}(\lambda)=1.
+  \end{equation*}
+
+- For every \( \lambda \in \sigma(\mathbf{A}) \), 
+
+  \begin{equation*}
+  \operatorname{alg\,mult}_{\mathbf{A}}(\lambda)
+  =
+  \operatorname{geo\,mult}_{\mathbf{A}}(\lambda).
+  \end{equation*}
+
+  In other words, every eigenvalue of \( \mathbf{A} \) is *semisimple* (see: [[id:3f196b60-f753-4d83-a92b-b0d1b38d16a4][Multiplicity of Eigenvalues]]).
+
+- \( \mathbf{A} \) has a complete set of \(n\) linearly independent eigenvectors; equivalently, there exists an invertible matrix \( \mathbf{P} \) whose columns are eigenvectors of \( \mathbf{A} \).

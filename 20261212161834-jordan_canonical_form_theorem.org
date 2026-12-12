@@ -1,0 +1,87 @@
+:PROPERTIES:
+:ID:       ca03a5b4-b779-452b-b85b-05e13530c94c
+:END:
+#+title: Jordan canonical form theorem
+
+
+* Jordan Canonical Form Theorem
+
+For every \( \mathbf{A} \in \mathbb{C}^{n\times n} \), there exists an invertible matrix \( \mathbf{P} \) such that
+\begin{equation*}
+\mathbf{P}^{-1}\mathbf{A}\mathbf{P} = \mathbf{J}.
+\end{equation*}
+
+The matrix \( \mathbf{J} \) has the form of a [[id:637eb409-ec9f-49f0-9806-c04964d90993][Jordan canonical form]] and has the following properties.
+
+- \( \mathbf{J} \) contains one Jordan segment \( \mathbf{J}(\lambda) \) corresponding to each eigenvalue \( \lambda \in \sigma(\mathbf{A}) \).
+
+- Each Jordan segment \( \mathbf{J}(\lambda) \) contains
+  \( t = \dim N(\mathbf{A}-\lambda\mathbf{I}) \)
+  Jordan blocks.
+
+- The number \( \mu_i(\lambda) \) of \( i\times i \) Jordan blocks contained in \( \mathbf{J}(\lambda) \) is given by
+  \begin{equation*}
+  \mu_i(\lambda)
+  =
+  r_{i-1}(\lambda)
+  -2r_i(\lambda)
+  +r_{i+1}(\lambda),
+  \end{equation*}
+  where
+  \begin{equation*}
+  r_i(\lambda)
+  =
+  \operatorname{rank}\left((\mathbf{A}-\lambda\mathbf{I})^i\right).
+  \end{equation*}
+
+- The largest Jordan block in the Jordan segment \( \mathbf{J}(\lambda) \) has size \( k\times k \), where
+  \( k = \operatorname{index}(\lambda) \).
+
+* Uniqueness of Jordan canonical form
+
+The structure of \( \mathbf{J} \) is unique in the sense that the number and sizes of the Jordan blocks are uniquely determined by the matrix \( \mathbf{A} \).
+
+Two \( n\times n \) matrices \( \mathbf{A} \) and \( \mathbf{B} \) are said to be *similar* if they have the same Jordan canonical form; equivalently, if there exists an invertible matrix \( \mathbf{Q} \) such that
+\begin{equation*}
+\mathbf{B}=\mathbf{Q}^{-1}\mathbf{A}\mathbf{Q}.
+\end{equation*}
+
+* Jordan chains (generalized eigenvectors)
+
+The matrix \( \mathbf{P} \) in
+\begin{equation*}
+\mathbf{P}^{-1}\mathbf{A}\mathbf{P} = \mathbf{J}
+\end{equation*}
+is not uniquely determined.
+
+However, its columns always form Jordan chains, or generalized eigenvectors, in the following sense.
+
+For each Jordan block \( \mathbf{J}_\star(\lambda) \), there exists a subset of column vectors \( \mathbf{P}_\star \) located within \( \mathbf{P} \), so that
+\begin{equation*}
+\mathbf{P} =
+\left[
+\cdots \mid \mathbf{P}_\star \mid \cdots
+\right],
+\end{equation*}
+and, for some \( i \) and \( x_\star \),
+\begin{equation*}
+\mathbf{P}_\star
+=
+\left[
+(\mathbf{A}-\lambda\mathbf{I})^i x_\star
+\mid
+(\mathbf{A}-\lambda\mathbf{I})^{i-1}x_\star
+\mid
+\cdots
+\mid
+(\mathbf{A}-\lambda\mathbf{I})x_\star
+\mid
+x_\star
+\right].
+\end{equation*}
+
+Here, \( (\mathbf{A}-\lambda\mathbf{I})^i x_\star \) is an eigenvector corresponding to \( \lambda \).
+
+Although there are formulas for determining \( i \) and \( x_\star \), the calculations can become quite complicated.
+
+- Carl D. Meyer, *Matrix Analysis and Applied Linear Algebra*, SIAM, Philadelphia, 2000, p. 594.
