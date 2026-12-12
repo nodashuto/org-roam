@@ -6,5 +6,20 @@
 Here is a video link https://www.youtube.com/watch?v=AyhPmypHDEw
 
 
+* Change web view page title
+
+#+begin_src
+  org-roam-ui/
+├── org-roam-ui.el
+├── public/
+└── web/
+#+end_src
+
+#+begin_src
+  out\manifest.json:3: "short_name": "ORUI",
+#+end_src
+
+* Links
+
 - https://www.orgroam.com/
 - https://github.com/org-roam/org-roam

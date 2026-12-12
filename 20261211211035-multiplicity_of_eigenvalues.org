@@ -6,7 +6,8 @@
 
 - [[id:0dc3517c-80fd-42f1-9d90-150f8010fa28][eigenvalues and eigenvectors]]
 
-* Algebraic Multiplicity
+* Multiplicity of Eigenvalues
+** Algebraic Multiplicity
 
 The **algebraic multiplicity** of an eigenvalue \( \lambda \) of a matrix \( \mathbf{A} \) is the multiplicity of \( \lambda \) as a root of the characteristic polynomial.
 
@@ -30,7 +31,7 @@ If
 
 then \( \lambda \) is called a **simple eigenvalue**.
 
-* Geometric Multiplicity
+** Geometric Multiplicity
 
 The **geometric multiplicity** of an eigenvalue \( \lambda \) of a matrix \( \mathbf{A} \) is the dimension of the eigenspace associated with \( \lambda \).
 
