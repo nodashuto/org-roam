@@ -1,0 +1,66 @@
+:PROPERTIES:
+:ID:       a61c9349-a866-4014-95d6-f90046869bbe
+:END:
+#+title: Matrix Function on Jordan Canonical Form
+#+OPTIONS: toc:nil num:t
+
+[[id:637eb409-ec9f-49f0-9806-c04964d90993][Jordan canonical form]]
+
+
+
+* Overview
+
+If \(A \in \mathbb{C}^{n \times n}\) has Jordan canonical form \(J = P^{-1}AP\) (where \(P\) is invertible), and \(f\) is holomorphic (or sufficiently differentiable) on an open set containing the eigenvalues of \(A\), then \(f(J)\) is **block diagonal** across the Jordan blocks of \(J\).
+
+* Structure of \(f(J)\)
+
+Suppose \(J\) consists of Jordan blocks \(J_1, J_2, \dots, J_k\):
+
+\[J = \operatorname{diag}(J_1, J_2, \dots, J_k)\]
+
+Then \(f(J)\) applies \(f\) to each block independently:
+
+\[f(J) = \operatorname{diag}\big(f(J_1), f(J_2), \dots, f(J_k)\big)\]
+
+For the original matrix \(A = P J P^{-1}\):
+
+\[f(A) = P f(J) P^{-1}\]
+
+* Expression for a Single Jordan Block \(f(J_m)\)
+
+For an \(m \times m\) Jordan block with eigenvalue \(\lambda \in \mathbb{C}\):
+
+\[J_m(\lambda) = \begin{pmatrix}
+\lambda & 1 & 0 & \cdots & 0 \\
+0 & \lambda & 1 & \cdots & 0 \\
+0 & 0 & \lambda & \ddots & \vdots \\
+\vdots & \vdots & \vdots & \ddots & 1 \\
+0 & 0 & 0 & \cdots & \lambda
+\end{pmatrix} = \lambda I_m + N_m\]
+
+where \(I_m\) is the \(m \times m\) identity matrix and \(N_m\) is the \(m \times m\) nilpotent shift matrix with \(1\)s on the superdiagonal (\(N_m^m = 0\)).
+
+Using a Taylor expansion around \(\lambda\) and the nilpotency of \(N_m\), \(f(J_m(\lambda))\) is an upper-triangular Toeplitz matrix:
+
+\[f(J_m(\lambda)) = \sum_{r=0}^{m-1} \frac{f^{(r)}(\lambda)}{r!} N_m^r = \begin{pmatrix}
+f(\lambda) & f'(\lambda) & \frac{f''(\lambda)}{2!} & \cdots & \frac{f^{(m-1)}(\lambda)}{(m-1)!} \\
+0 & f(\lambda) & f'(\lambda) & \cdots & \frac{f^{(m-2)}(\lambda)}{(m-2)!} \\
+0 & 0 & f(\lambda) & \ddots & \vdots \\
+\vdots & \vdots & \vdots & \ddots & f'(\lambda) \\
+0 & 0 & 0 & \cdots & f(\lambda)
+\end{pmatrix}\]
+
+Entrywise, for row \(i\) and column \(j\) (\(1 \le i, j \le m\)):
+
+\[\big(f(J_m(\lambda))\big)_{ij} = \begin{cases}
+\dfrac{f^{(j-i)}(\lambda)}{(j-i)!}, & i \le j, \\[8pt]
+0, & i > j.
+\end{cases}\]
+
+* Key Conditions and Edge Cases
+
+- *Analyticity / Differentiability:* A block of size \(m\) requires \(f\) to be at least \((m-1)\)-times differentiable at \(\lambda\) (typically holomorphic/analytic on an open neighborhood of the spectrum of \(A\)).
+- *Diagonalizable \(A\) (\(m = 1\) blocks):* Every Jordan block is \(1 \times 1\), giving \(f(J) = \operatorname{diag}(f(\lambda_1), f(\lambda_2), \dots, f(\lambda_n))\) with no derivative terms.
+- *Polynomial \(f\):* Holds purely algebraically for any matrix without needing analyticity, since \(f^{(r)}(\lambda) = 0\) for \(r > \deg(f)\).
+
+[[id:cb64751b-2cc4-43dd-bfff-8a2c8efadf2a][Why Derivatives Appear in Matrix Functions on Jordan Blocks]]

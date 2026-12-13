@@ -4,8 +4,10 @@
 #+title: Examples of Semisimple Matrices
 
 [[id:3f196b60-f753-4d83-a92b-b0d1b38d16a4][Multiplicity of Eigenvalues]]
+[[id:637eb409-ec9f-49f0-9806-c04964d90993][Jordan canonical form]]
 
-* Example 1: Semisimple Eigenvalue
+* Examples of Semisimple Matrices
+** Example 1: Semisimple Eigenvalue
 
 Consider
 
@@ -69,7 +71,7 @@ There are two linearly independent eigenvectors, for example,
 
 The matrix is already diagonal, so there is no nontrivial Jordan block.
 
-* Example 2: Non-Semisimple Eigenvalue
+** Example 2: Non-Semisimple Eigenvalue
 
 Consider
 

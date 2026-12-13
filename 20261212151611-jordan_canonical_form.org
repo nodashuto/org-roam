@@ -65,3 +65,6 @@ can contain several Jordan blocks of different sizes.
 The formulas determining the sizes and numbers of the Jordan blocks are
 given by the complete description of the Jordan canonical form in the
 Jordan canonical form theorem.
+
+
+[[id:05770e71-0b14-4e27-ae8e-16826c98a9a6][Examples of Semisimple Matrices]]
