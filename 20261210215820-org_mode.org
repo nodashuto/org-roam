@@ -6,6 +6,7 @@
 
 
 [[id:7b21b967-4ed3-4661-9632-3bd064120d1a][org-roam]]
+[[id:c51b6984-a1aa-43ae-9b71-0540c4c856c9][Gemini-Org-Mode-Formatting-Rules]]
 
 * Display math in org-mode
 
@@ -15,5 +16,6 @@ The equation is \(E = mc^2\).
 Then use ~C-c C-x C-l~ (org-toggle-latex-fragment) to render it.
 
 Hide all LaTeX previews by ~C-u C-c C-x C-l~ , or ~M-x M-x org-latex-preview~. 
+
 
 

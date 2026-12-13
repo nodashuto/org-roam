@@ -1,0 +1,19 @@
+:PROPERTIES:
+:ID:       c51b6984-a1aa-43ae-9b71-0540c4c856c9
+:END:
+#+title: Gemini-Org-Mode-Formatting-Rules
+#+AUTHOR: Gemini (Auto)
+#+OPTIONS: toc:nil num:t
+
+[[id:1c0995bb-4e21-4439-9de2-320ea7aafa63][org-mode]]
+
+* Org-Mode Export Settings
+
+- *Output Wrapper:* Fenced ~org~ code block (```org) so raw syntax is preserved and easy to copy-paste.
+- *Document Headers:*
+  - ~#+TITLE:~
+  - ~#+AUTHOR: Gemini (Auto)~
+  - ~#+OPTIONS: toc:nil num:t~
+- *Structure & Lists:* Top-level ~*~ headings and ~-~ bullet points, with *bold* or /italic/ Org emphasis where appropriate.
+- *Math Delimiters:* Inline \( ... \) and display \[ ... \] instead of ~$~ or ~$$~.
+
