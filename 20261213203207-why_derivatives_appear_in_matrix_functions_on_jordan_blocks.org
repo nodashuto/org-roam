@@ -2,6 +2,7 @@
 :ID:       cb64751b-2cc4-43dd-bfff-8a2c8efadf2a
 :END:
 #+title: Why Derivatives Appear in Matrix Functions on Jordan Blocks
+#+AUTHOR: Gemini (Auto)
 #+OPTIONS: toc:nil num:t
 
 * Overview

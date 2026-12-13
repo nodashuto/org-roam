@@ -2,10 +2,11 @@
 :ID:       a61c9349-a866-4014-95d6-f90046869bbe
 :END:
 #+title: Matrix Function on Jordan Canonical Form
+#+AUTHOR: Gemini (Auto)
 #+OPTIONS: toc:nil num:t
 
-[[id:637eb409-ec9f-49f0-9806-c04964d90993][Jordan canonical form]]
 
+[[id:637eb409-ec9f-49f0-9806-c04964d90993][Jordan canonical form]]
 
 
 * Overview
