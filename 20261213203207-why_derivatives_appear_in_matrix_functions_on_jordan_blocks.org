@@ -38,8 +38,8 @@ Substitute the matrix \(J_m(\lambda)\) for \(z\). Since \(J_m(\lambda) - \lambda
 
 Two things happen at once:
 
-- *Nilpotency truncates the series:* Because \(N_m^m = 0\) (and all higher powers \(N_m^{m+1}, N_m^{m+2}, \dots\) are also zero), the infinite sum stops at \(r = m - 1\).
-- *Taylor coefficients are derivatives:* The coefficient of \(N_m^r\) in a power series centered at \(\lambda\) is literally \(\dfrac{f^{(r)}(\lambda)}{r!}\).
+- *Nilpotency truncates the series:* Because \(N_m^m = 0\) (and all higher powers \(N_m^{m+1}, N_m^{m+2}, \dots\) are also zero), the infinite sum stops at \(r = m - 1\). 
+- *Taylor coefficients are derivatives:* The coefficient of \(N_m^r\) in a power series centered at \(\lambda\) is literally \(\dfrac{f^{(r)}(\lambda)}{r!}\). 
 
 * Intuition: How Each Shift \(N_m^r\) Acts
 
@@ -49,5 +49,6 @@ Each power \(N_m^r\) shifts entries right by \(r\) columns:
 - \(N_m^1\) (shift by \(1\)): puts \(f'(\lambda)\) on the first superdiagonal.
 - \(N_m^2\) (shift by \(2\)): puts \(\dfrac{f''(\lambda)}{2!}\) on the second superdiagonal.
 
-Geometrically/algebraically, a Jordan block represents **generalized eigenvectors** (a "chain" where each vector maps to the next plus \(\lambda\) times itself). Moving \(r\) steps along that chain is sensitive to how fast the eigenvalue contribution \(f(\lambda)\) changes as \(\lambda\) varies—which is measured by the \(r\)-th derivative \(f^{(r)}(\lambda)\).
+Geometrically/algebraically, a Jordan block represents **generalized eigenvectors** (a "chain" where each vector maps to the next plus \(\lambda\) times itself).
+Moving \(r\) steps along that chain is sensitive to how fast the eigenvalue contribution \(f(\lambda)\) changes as \(\lambda\) varies—which is measured by the \(r\)-th derivative \(f^{(r)}(\lambda)\).
 

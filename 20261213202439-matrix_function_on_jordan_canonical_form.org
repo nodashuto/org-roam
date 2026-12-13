@@ -58,10 +58,15 @@ Entrywise, for row \(i\) and column \(j\) (\(1 \le i, j \le m\)):
 0, & i > j.
 \end{cases}\]
 
+
+- [[id:cb64751b-2cc4-43dd-bfff-8a2c8efadf2a][Why Derivatives Appear in Matrix Functions on Jordan Blocks]]
+
 * Key Conditions and Edge Cases
 
 - *Analyticity / Differentiability:* A block of size \(m\) requires \(f\) to be at least \((m-1)\)-times differentiable at \(\lambda\) (typically holomorphic/analytic on an open neighborhood of the spectrum of \(A\)).
 - *Diagonalizable \(A\) (\(m = 1\) blocks):* Every Jordan block is \(1 \times 1\), giving \(f(J) = \operatorname{diag}(f(\lambda_1), f(\lambda_2), \dots, f(\lambda_n))\) with no derivative terms.
 - *Polynomial \(f\):* Holds purely algebraically for any matrix without needing analyticity, since \(f^{(r)}(\lambda) = 0\) for \(r > \deg(f)\).
 
-[[id:cb64751b-2cc4-43dd-bfff-8a2c8efadf2a][Why Derivatives Appear in Matrix Functions on Jordan Blocks]]
+
+
+
