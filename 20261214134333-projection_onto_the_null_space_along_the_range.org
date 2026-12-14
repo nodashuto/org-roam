@@ -1,0 +1,50 @@
+:PROPERTIES:
+:ID:       6947c04c-125a-4480-ab97-e23d3df079be
+:END:
+#+title: Projection onto the Null Space Along the Range
+#+author: ChatGPT (GPT-6)
+#+filetags: 
+#+options: toc:nil \n:t
+
+
+Let
+
+\begin{equation*}
+T=\mathbf{A}-\lambda_i\mathbf{I}.
+\end{equation*}
+
+The integer \(k_i\) is the smallest positive integer for which the null spaces stabilize:
+
+\begin{equation*}
+N(T^{k_i})=N(T^{k_i+1}).
+\end{equation*}
+
+Thus,
+
+\begin{equation*}
+N(T^{k_i})=N(T^{k_i+1})=N(T^{k_i+2})=\cdots,
+\end{equation*}
+
+and \(N(T^{k_i})\) is the generalized eigenspace associated with \(\lambda_i\).
+
+The phrase "the projector onto \(N(T^{k_i})\) along \(R(T^{k_i})\)" means that every vector \(\mathbf{x}\) is decomposed as
+
+\begin{equation*}
+\mathbf{x}=\mathbf{x}_N+\mathbf{x}_R,
+\end{equation*}
+
+where
+
+\begin{equation*}
+\mathbf{x}_N\in N(T^{k_i}),
+\qquad
+\mathbf{x}_R\in R(T^{k_i}).
+\end{equation*}
+
+The projector keeps the null-space component:
+
+\begin{equation*}
+P_i\mathbf{x}=\mathbf{x}_N.
+\end{equation*}
+
+Thus, *onto* tells us which subspace we keep, while *along* tells us which complementary subspace is discarded.

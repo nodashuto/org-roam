@@ -1,0 +1,51 @@
+:PROPERTIES:
+:ID:       d8b3f52f-a226-4115-81d2-592cbb5c7ab9
+:END:
+#+title: Spectral Theorem for Matrix Functions
+#+author: 
+#+filetags: :math:linear-algebra: 
+#+options: toc:nil \n:t
+
+
+[[id:a61c9349-a866-4014-95d6-f90046869bbe][Matrix Function on Jordan Canonical Form]]
+
+* Spectral Theorem for General Matrices
+
+Let the spectrum of a matrix \( \mathbf{A} \in \mathbb{C}^{n\times n} \) be
+
+\begin{equation*}
+\sigma(\mathbf{A}) = \{\lambda_1, \cdots, \lambda_s\}.
+\end{equation*}
+
+Then,
+
+\begin{equation*}
+f(\mathbf{A}) =
+\sum_{i=1}^s
+\sum_{j=0}^{k_i-1}
+\frac{f^{(j)}(\lambda_i)}{j!}
+(\mathbf{A}-\lambda_i\mathbf{I})^j
+\mathbf{G}_i.
+\end{equation*}
+
+Here, \( \mathbf{G}_i \) has the following properties:
+
+- \( \mathbf{G}_i \) is a projector (that is, \( \mathbf{G}_i^2 = \mathbf{G}_i \)) and is the projector onto \( N((\mathbf{A}-\lambda_i\mathbf{I})^{k_i}) \) along \( R((\mathbf{A}-\lambda_i\mathbf{I})^{k_i}) \).
+
+- \( \mathbf{G}_1+\mathbf{G}_2+\cdots+\mathbf{G}_s=\mathbf{I}. \) 
+
+- If \( i \neq j \), then \(  \mathbf{G}_i\mathbf{G}_j=\mathbf{0}. \)
+
+
+- \( \mathbf{A}-\lambda_i\mathbf{I} \) commutes with \( \mathbf{G}_i \), that is, 
+\begin{equation*}
+(\mathbf{A}-\lambda_i\mathbf{I})\mathbf{G}_i
+=
+\mathbf{G}_i(\mathbf{A}-\lambda_i\mathbf{I}),
+\end{equation*}
+and its restriction to the range of \( \mathbf{G}_i \) is nilpotent of index \( k_i \).
+
+The matrices \( \mathbf{G}_i \) are called the **spectral projectors** of the matrix \( \mathbf{A} \).
+
+
+[[id:6947c04c-125a-4480-ab97-e23d3df079be][Projection onto the Null Space Along the Range]]
