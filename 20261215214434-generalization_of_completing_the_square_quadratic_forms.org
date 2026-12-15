@@ -1,0 +1,217 @@
+:PROPERTIES:
+:ID:       f3be447b-358a-465d-a2a1-200b501934f1
+:END:
+#+title: Generalization of Completing the Square (Quadratic Forms)
+#+author: GPT-6
+#+filetags: :math:linear-algebra:
+#+options: toc:nil \n:t
+
+
+* Generalization of Completing the Square (Quadratic Forms)
+
+For example, consider the quadratic form
+
+\begin{equation*}
+3x^2 - 2xy + 3y^2.
+\end{equation*}
+
+Applying the change of variables
+
+\begin{equation*}
+\begin{pmatrix}
+X \\
+Y
+\end{pmatrix}
+=
+\frac{1}{\sqrt{2}}
+\begin{pmatrix}
+1 & 1 \\
+1 & -1
+\end{pmatrix}
+\begin{pmatrix}
+x \\
+y
+\end{pmatrix},
+\end{equation*}
+
+we obtain
+
+\begin{align*}
+3x^2 - 2xy + 3y^2
+&= 2 \left(\frac{x}{\sqrt{2}} + \frac{y}{\sqrt{2}}\right)^2 + 4 \left(\frac{x}{\sqrt{2}} - \frac{y}{\sqrt{2}}\right)^2 \\
+&= 2X^2 + 4Y^2
+\end{align*}
+
+Thus, the quadratic form can be transformed into the simple form
+
+\begin{equation*}
+2X^2 + 4Y^2
+\end{equation*}
+
+which contains no cross term.
+
+This can be viewed as a generalization of completing the square.
+
+
+* Diagonalization of Quadratic Forms
+
+Consider the quadratic form
+
+\begin{equation*}
+3x^2-2xy+3y^2.
+\end{equation*}
+
+We can write it in matrix form as
+
+\begin{equation*}
+3x^2-2xy+3y^2
+=
+\begin{pmatrix}
+x & y
+\end{pmatrix}
+\begin{pmatrix}
+3 & -1\\
+-1 & 3
+\end{pmatrix}
+\begin{pmatrix}
+x\\
+y
+\end{pmatrix}.
+\end{equation*}
+
+Let
+
+\begin{equation*}
+\mathbf{A}
+=
+\begin{pmatrix}
+3 & -1\\
+-1 & 3
+\end{pmatrix}.
+\end{equation*}
+
+** Find the eigenvalues
+
+The eigenvalues of \( \mathbf{A} \) are obtained from the characteristic equation
+
+\begin{equation*}
+\det(\mathbf{A}-\lambda\mathbf{I})
+=
+\begin{vmatrix}
+3-\lambda & -1\\
+-1 & 3-\lambda
+\end{vmatrix}
+=0.
+\end{equation*}
+
+Therefore,
+
+\begin{equation*}
+(3-\lambda)^2-1=0,
+\end{equation*}
+
+which gives
+
+\begin{equation*}
+\lambda_1=2,
+\qquad
+\lambda_2=4.
+\end{equation*}
+
+** Find the eigenvectors
+
+For \( \lambda_1=2 \), a normalized eigenvector is
+
+\begin{equation*}
+\mathbf{v}_1
+=
+\frac{1}{\sqrt{2}}
+\begin{pmatrix}
+1\\
+1
+\end{pmatrix}.
+\end{equation*}
+
+For \( \lambda_2=4 \), a normalized eigenvector is
+
+\begin{equation*}
+\mathbf{v}_2
+=
+\frac{1}{\sqrt{2}}
+\begin{pmatrix}
+1\\
+-1
+\end{pmatrix}.
+\end{equation*}
+
+Thus, the orthogonal matrix whose columns are the normalized eigenvectors is
+
+\begin{equation*}
+\mathbf{Q}
+=
+\frac{1}{\sqrt{2}}
+\begin{pmatrix}
+1 & 1\\
+1 & -1
+\end{pmatrix}.
+\end{equation*}
+
+Since \( \mathbf{A} \) is symmetric, it can be orthogonally diagonalized:
+
+\begin{equation*}
+\mathbf{Q}^{T}\mathbf{A}\mathbf{Q}
+=
+\begin{pmatrix}
+2 & 0\\
+0 & 4
+\end{pmatrix}.
+\end{equation*}
+
+** Change of Variables
+
+Let
+
+\begin{equation*}
+\begin{pmatrix}
+X\\
+Y
+\end{pmatrix}
+=
+\mathbf{Q}^{T}
+\begin{pmatrix}
+x\\
+y
+\end{pmatrix}
+=
+\frac{1}{\sqrt{2}}
+\begin{pmatrix}
+1 & 1\\
+1 & -1
+\end{pmatrix}
+\begin{pmatrix}
+x\\
+y
+\end{pmatrix}.
+\end{equation*}
+
+Therefore,
+
+\begin{equation*}
+X=\frac{x+y}{\sqrt{2}},
+\qquad
+Y=\frac{x-y}{\sqrt{2}}.
+\end{equation*}
+
+The quadratic form then becomes
+
+\begin{equation*}
+3x^2-2xy+3y^2
+=
+2X^2+4Y^2.
+\end{equation*}
+
+Thus, the cross term \(xy\) has been eliminated, and the quadratic form has been diagonalized:
+
+\begin{equation*}
+2X^2+4Y^2.
+\end{equation*}

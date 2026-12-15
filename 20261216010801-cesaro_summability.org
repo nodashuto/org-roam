@@ -1,0 +1,188 @@
+:PROPERTIES:
+:ID:       bcdb777a-6096-463b-8c5f-f2a3d647bc43
+:END:
+#+title: Cesàro Summability
+#+author: GPT-6
+#+filetags: :math:linear-algebra:
+#+options: toc:nil \n:t
+
+
+
+* Cesàro Summability
+
+Consider a scalar sequence
+
+\begin{equation*}
+\{\alpha_1,\alpha_2,\alpha_3,\dots\}.
+\end{equation*}
+
+We can define its sequence of arithmetic means
+
+\begin{equation*}
+\mu_1=\alpha_1,
+\qquad
+\mu_2=\frac{\alpha_1+\alpha_2}{2},
+\qquad
+\dots,
+\qquad
+\mu_n=\frac{\alpha_1+\alpha_2+\cdots+\alpha_n}{n}.
+\end{equation*}
+
+The sequence \( \{\mu_n\} \) is called the *Cesàro mean sequence* of \( \{\alpha_n\} \).
+
+If
+
+\begin{equation*}
+\lim_{n\to\infty}\mu_n=\alpha
+\end{equation*}
+
+exists, then \( \{\alpha_n\} \) is said to be *Cesàro summable to* \( \alpha \).
+
+If \( \{\alpha_n\} \) converges to \( \alpha \), then its Cesàro mean
+sequence also converges to \( \alpha \):
+
+\begin{equation*}
+\alpha_n\to\alpha
+\quad\Longrightarrow\quad
+\mu_n\to\alpha.
+\end{equation*}
+
+However, the converse is not true. Thus, ordinary convergence implies
+Cesàro summability, but Cesàro summability does not necessarily imply
+ordinary convergence.
+
+For example, consider the oscillating sequence
+
+\begin{equation*}
+0,1,0,1,\dots.
+\end{equation*}
+
+This sequence does not converge. However, its Cesàro means converge to
+the average of \(0\) and \(1\):
+
+\begin{equation*}
+\mu_n\to\frac{1}{2}.
+\end{equation*}
+
+Thus, the sequence is Cesàro summable to \(1/2\), even though it is not
+convergent.
+
+The averaging process has a smoothing effect: oscillations that prevent
+the original sequence from converging can disappear in the Cesàro mean
+sequence, allowing it to converge to an average value.
+
+The same idea applies to sequences of vectors and matrices.
+
+* Cesàro Summability of Matrix Powers
+
+For a square matrix \( \mathbf A \), the Cesàro summability of the
+sequence of matrix powers
+
+\begin{equation*}
+\mathcal{P}
+=
+\{\mathbf A^k\}_{k=0}^{\infty}
+\end{equation*}
+
+is particularly important.
+
+For \( \mathbf A\in\mathbf C^{n\times n} \), the sequence
+\( \{\mathbf A^k\}_{k=0}^{\infty} \) is Cesàro summable if and only if
+
+\begin{equation*}
+\rho(\mathbf A)<1,
+\end{equation*}
+
+or
+
+\begin{equation*}
+\rho(\mathbf A)=1
+\end{equation*}
+
+and every eigenvalue of \( \mathbf A \) on the unit circle is
+semisimple.
+
+In this case, the Cesàro mean converges:
+
+\begin{equation*}
+\lim_{k\to\infty}
+\frac{\mathbf I+\mathbf A+\cdots+\mathbf A^{k-1}}{k}
+=
+\mathbf G.
+\end{equation*}
+
+The limit \( \mathbf G \) is the projector onto \( N(\mathbf I-\mathbf A) \) along \( R(\mathbf I-\mathbf A). \)
+
+
+Notice that
+
+\begin{equation*}
+\mathbf G\neq\mathbf 0
+\end{equation*}
+
+if and only if
+
+\begin{equation*}
+1\in\sigma(\mathbf A).
+\end{equation*}
+
+When \(1\) is an eigenvalue of \( \mathbf A \), \( \mathbf G \) is precisely
+the spectral projector associated with the eigenvalue \( \lambda=1 \).
+
+* Relation to the Convergence of \( \mathbf A^k \)
+
+If
+
+\begin{equation*}
+\lim_{k\to\infty}\mathbf A^k=\mathbf G,
+\end{equation*}
+
+then \( \{\mathbf A^k\} \) is necessarily Cesàro summable to \( \mathbf G \):
+
+\begin{equation*}
+\lim_{k\to\infty}
+\frac{\mathbf I+\mathbf A+\cdots+\mathbf A^{k-1}}{k}
+=
+\mathbf G.
+\end{equation*}
+
+However, the converse is not true.
+
+For example, let
+
+\begin{equation*}
+\mathbf A=-\mathbf I.
+\end{equation*}
+
+Then
+
+\begin{equation*}
+\mathbf A^k=(-1)^k\mathbf I,
+\end{equation*}
+
+so \( \mathbf A^k \) does not converge. However,
+
+\begin{equation*}
+\frac{1}{k}
+\sum_{j=0}^{k-1}\mathbf A^j
+=
+\frac{1}{k}
+\left(
+\mathbf I-\mathbf I+\mathbf I-\mathbf I+\cdots
+\right)
+\longrightarrow
+\mathbf 0.
+\end{equation*}
+
+Thus, \( \{\mathbf A^k\} \) is Cesàro summable to \( \mathbf0 \), even
+though \( \mathbf A^k \) itself does not converge.
+
+Therefore,
+
+\begin{equation*}
+\mathbf A^k\to\mathbf G
+\quad\Longrightarrow\quad
+\mathbf A^k\text{ is Cesàro summable to }\mathbf G,
+\end{equation*}
+
+but the converse does not hold.
