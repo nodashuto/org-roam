@@ -48,3 +48,11 @@ P_i\mathbf{x}=\mathbf{x}_N.
 \end{equation*}
 
 Thus, *onto* tells us which subspace we keep, while *along* tells us which complementary subspace is discarded.
+
+\begin{equation*}
+P_i\mathbf{x}_R=\mathbf{0}.
+\end{equation*}
+
+
+
+
