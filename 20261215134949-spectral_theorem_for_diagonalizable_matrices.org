@@ -1,0 +1,83 @@
+:PROPERTIES:
+:ID:       77bd0ee6-bf3f-49df-9e6d-791afa629b1a
+:END:
+#+title: Spectral Theorem for Diagonalizable Matrices
+#+author: 
+#+filetags: 
+#+options: toc:nil \n:t
+
+
+
+[[id:d8b3f52f-a226-4115-81d2-592cbb5c7ab9][Spectral Theorem for Matrix Functions]]
+
+* Spectral Theorem for Diagonalizable Matrices
+
+Let the spectrum of a matrix \( \mathbf{A} \) be
+
+\begin{equation*}
+\sigma(\mathbf{A}) = \{\lambda_1, \lambda_2, \dots, \lambda_s\}.
+\end{equation*}
+
+Then,
+
+\begin{equation*}
+\mathbf{A}
+=
+\lambda_1\mathbf{G}_1
++
+\lambda_2\mathbf{G}_2
++
+\cdots
++
+\lambda_s\mathbf{G}_s.
+\end{equation*}
+
+Furthermore,
+
+\begin{equation*}
+f(\mathbf{A})
+=
+f(\lambda_1)\mathbf{G}_1
++
+f(\lambda_2)\mathbf{G}_2
++
+\cdots
++
+f(\lambda_s)\mathbf{G}_s.
+\end{equation*}
+
+Here, the spectral projectors \( \mathbf{G}_i \) have the following properties:
+
+- \( \mathbf{G}_i = \mathbf{G}_i^2 \) is the projector onto the eigenspace \( N(\mathbf{A}-\lambda_i\mathbf{I}) \) along \( R(\mathbf{A}-\lambda_i\mathbf{I}) \).
+
+- 
+\begin{equation*}
+\mathbf{G}_1+\mathbf{G}_2+\cdots+\mathbf{G}_s=\mathbf{I}.
+\end{equation*}
+
+- If \( i\neq j \), then
+\begin{equation*}
+\mathbf{G}_i\mathbf{G}_j=\mathbf{0}.
+\end{equation*}
+
+- The spectral projector \( \mathbf{G}_i \) can be expressed as
+\begin{equation*}
+\mathbf{G}_i
+=
+\prod_{\substack{j=1\\j\neq i}}^s
+\frac{\mathbf{A}-\lambda_j\mathbf{I}}
+{\lambda_i-\lambda_j},
+\qquad
+i=1,2,\dots,s.
+\end{equation*}
+
+If \( \lambda_i \) is a simple eigenvalue, then
+
+\begin{equation*}
+\mathbf{G}_i
+=
+\frac{\mathbf{x}\mathbf{y}^{\ast}}
+{\mathbf{y}^{\ast}\mathbf{x}},
+\end{equation*}
+
+where \( \mathbf{x} \) and \( \mathbf{y}^{\ast} \) are, respectively, a right eigenvector and a left eigenvector corresponding to \( \lambda_i \).
