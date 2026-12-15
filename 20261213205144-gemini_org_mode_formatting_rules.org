@@ -5,7 +5,7 @@
 #+AUTHOR: Gemini (Auto)
 #+OPTIONS: toc:nil num:t
 
-[[id:1c0995bb-4e21-4439-9de2-320ea7aafa63][org-mode]]
+
 
 * Org-Mode Export Settings
 
@@ -15,5 +15,5 @@
   - ~#+AUTHOR: Gemini (Auto)~
   - ~#+OPTIONS: toc:nil num:t~
 - *Structure & Lists:* Top-level ~*~ headings and ~-~ bullet points, with *bold* or /italic/ Org emphasis where appropriate.
-- *Math Delimiters:* Inline \( ... \) and display \[ ... \] instead of ~$~ or ~$$~.
+- *Math Delimiters:* Inline ~\( ... \)~ and display ~\[ ... \]~ instead of ~$~ or ~$$~.
 
