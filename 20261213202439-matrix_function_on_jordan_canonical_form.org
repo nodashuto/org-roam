@@ -7,7 +7,7 @@
 
 
 [[id:637eb409-ec9f-49f0-9806-c04964d90993][Jordan canonical form]]
-
+[[id:fabff768-adb2-481c-8608-6319aedbf6e3][Matrix Functions]]
 
 * Overview
 

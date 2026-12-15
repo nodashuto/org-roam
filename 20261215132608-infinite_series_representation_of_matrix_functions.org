@@ -1,0 +1,38 @@
+:PROPERTIES:
+:ID:       7581877e-bba9-44fa-a3c0-c1f69b57b837
+:END:
+#+title: Infinite Series Representation of Matrix Functions
+#+author: 
+#+filetags: :matrix:
+#+options: toc:nil \n:t
+
+Another useful way to handle matrix functions is by using an infinite series.
+
+* Infinite Series Representation
+
+Suppose that
+
+\begin{equation*}
+\sum_{j=0}^{\infty} c_j(z-z_0)^j
+\end{equation*}
+
+converges to \( f(z) \) at every point inside the circle \( |z-z_0|=r \), and suppose that
+
+\begin{equation*}
+|\lambda-z_0| < r
+\end{equation*}
+
+for every eigenvalue \( \lambda \in \sigma(\mathbf{A}) \). Then
+
+\begin{equation*}
+\sum_{j=0}^{\infty} c_j(\mathbf{A}-z_0\mathbf{I})^j
+\end{equation*}
+
+converges, and
+
+\begin{equation*}
+f(\mathbf{A})
+=
+\sum_{j=0}^{\infty}
+c_j(\mathbf{A}-z_0\mathbf{I})^j.
+\end{equation*}

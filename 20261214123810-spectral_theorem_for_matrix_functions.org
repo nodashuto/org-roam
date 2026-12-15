@@ -7,7 +7,7 @@
 #+options: toc:nil \n:t
 
 
-[[id:a61c9349-a866-4014-95d6-f90046869bbe][Matrix Function on Jordan Canonical Form]]
+- [[id:a61c9349-a866-4014-95d6-f90046869bbe][Matrix Function on Jordan Canonical Form]]
 
 * Spectral Theorem for General Matrices
 

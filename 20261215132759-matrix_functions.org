@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID:       fabff768-adb2-481c-8608-6319aedbf6e3
+:END:
+#+title: Matrix Functions
+#+author: 
+#+filetags: :math:linear-algebra:
+#+options: toc:nil \n:t
+
+- [[id:a61c9349-a866-4014-95d6-f90046869bbe][Matrix Function on Jordan Canonical Form]]
+- [[id:7581877e-bba9-44fa-a3c0-c1f69b57b837][Infinite Series Representation of Matrix Functions]]
