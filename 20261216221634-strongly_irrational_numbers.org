@@ -1,0 +1,216 @@
+:PROPERTIES:
+:ID:       5ada8d41-1f26-40f3-8782-0435c5660ac8
+:END:
+#+title: Strongly Irrational Numbers
+#+author: GPT-6
+#+filetags: :math:number-theory:constructive-mathematics:
+#+options: toc:nil \n:t
+
+* Strongly Irrational Numbers
+
+From: @ColinTheMathmo@mathstodon.xyz
+
+The irrational numbers are precisely those real numbers that have a
+different distance from every rational number.
+
+From: @antoinechambertloir, To: @MartinEscardo @ColinTheMathmo
+
+One way to reframe this definition is to consider the map
+
+\begin{equation*}
+f_x\colon\mathbf Q\to\mathbf R,
+\qquad
+f_x(r)=|x-r|.
+\end{equation*}
+
+Then \(x\) is irrational exactly when \(f_x\) is injective.
+
+Is this a negative definition?
+
+From: @MartinEscardo, To: @antoinechambertloir @ColinTheMathmo
+
+This is an interesting way of understanding the problem, particularly
+if injectivity is defined positively by saying
+
+\begin{equation*}
+f(x)=f(y)\Longrightarrow x=y.
+\end{equation*}
+
+* Injectivity and Irrationality
+
+Let \(x\in\mathbf R\). Suppose that there are distinct rational numbers
+\(a,b\in\mathbf Q\) such that
+
+\begin{equation*}
+|x-a|=|x-b|.
+\end{equation*}
+
+Squaring both sides gives
+
+\begin{equation*}
+(x-a)^2=(x-b)^2.
+\end{equation*}
+
+Therefore,
+
+\begin{equation*}
+2x(b-a)=b^2-a^2,
+\end{equation*}
+
+and since \(a\ne b\),
+
+\begin{equation*}
+x=\frac{a+b}{2}.
+\end{equation*}
+
+Because \(a,b\in\mathbf Q\), it follows that
+
+\begin{equation*}
+x\in\mathbf Q.
+\end{equation*}
+
+Conversely, suppose that \(x\in\mathbf Q\). Then the distinct rational
+numbers
+
+\begin{equation*}
+a=x-1,
+\qquad
+b=x+1
+\end{equation*}
+
+satisfy
+
+\begin{equation*}
+|x-a|=|x-b|=1.
+\end{equation*}
+
+Hence \(x\) is rational if and only if there exist distinct rational
+numbers \(a,b\) such that
+
+\begin{equation*}
+|x-a|=|x-b|.
+\end{equation*}
+
+Equivalently,
+
+\begin{equation*}
+x\notin\mathbf Q
+\quad\Longleftrightarrow\quad
+\left(
+a\mapsto |x-a|
+\right)\colon\mathbf Q\to\mathbf R
+\text{ is injective}.
+\end{equation*}
+
+Thus, in classical mathematics, irrationality can be characterized by
+the injectivity of the distance-from-\(x\) map.
+
+* Strongly Irrational Numbers
+
+There is another distinction that becomes important in constructive
+mathematics.
+
+Classically, a real number \(x\) is irrational if
+
+\begin{equation*}
+x\notin\mathbf Q.
+\end{equation*}
+
+A stronger condition is that \(x\) has positive distance from every
+rational number:
+
+\begin{equation*}
+|x-r|>0
+\qquad
+\text{for every }r\in\mathbf Q.
+\end{equation*}
+
+In constructive mathematics, this condition is called
+*strongly irrational* or *strictly irrational*.
+
+Thus, constructively, it is useful to distinguish
+
+\begin{equation*}
+\text{irrational}
+\quad\text{from}\quad
+\text{strongly irrational}.
+\end{equation*}
+
+Here, ``irrational'' means simply
+
+\begin{equation*}
+x\notin\mathbf Q,
+\end{equation*}
+
+whereas ``strongly irrational'' means
+
+\begin{equation*}
+\forall r\in\mathbf Q,\quad |x-r|>0.
+\end{equation*}
+
+The latter condition explicitly asserts that \(x\) is separated from
+each rational number by a positive distance.
+
+In classical mathematics, these notions are equivalent. Indeed,
+
+\begin{equation*}
+x\notin\mathbf Q
+\quad\Longrightarrow\quad
+x\ne r
+\quad\Longrightarrow\quad
+|x-r|>0
+\end{equation*}
+
+for every \(r\in\mathbf Q\).
+
+In constructive mathematics, however, the implication
+
+\begin{equation*}
+x\notin\mathbf Q
+\quad\Longrightarrow\quad
+|x-r|>0
+\end{equation*}
+
+need not be constructively provable.
+
+Thus, constructively,
+
+\begin{equation*}
+\text{strongly irrational}
+\quad\Longrightarrow\quad
+\text{irrational},
+\end{equation*}
+
+but the converse may require additional principles.
+
+In particular, the converse is related to Markov's principle, which is
+not accepted in all varieties of constructive mathematics.
+
+* Summary
+
+The two notions can therefore be summarized as
+
+\begin{equation*}
+\boxed{
+\text{strongly irrational}
+\;\Longrightarrow\;
+\text{irrational}
+}
+\end{equation*}
+
+constructively, while classically they coincide.
+
+The injectivity characterization provides another perspective:
+
+\begin{equation*}
+x\notin\mathbf Q
+\quad\Longleftrightarrow\quad
+\left(
+r\mapsto|x-r|
+\right)\colon\mathbf Q\to\mathbf R
+\text{ is injective}.
+\end{equation*}
+
+This characterization is a classical equivalence and should be
+distinguished from the stronger constructive notion of strong
+irrationality.

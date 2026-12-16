@@ -1,0 +1,34 @@
+:PROPERTIES:
+:ID:       92db0651-e00c-46f7-88c7-cc213b6a3d26
+:END:
+#+title: Axiom of Choice
+#+author: GPT-6
+#+filetags: :math:logic:set-theory:
+#+options: toc:nil \n:t
+
+* Axiom of Choice
+
+The axiom of choice states that every family of inhabited sets has a
+choice function.
+
+More precisely, for every family of nonempty sets
+\( \{X_i\}_{i\in I} \), there exists a function
+
+\begin{equation*}
+f\colon I\to\bigcup_{i\in I}X_i
+\end{equation*}
+
+such that
+
+\begin{equation*}
+f(i)\in X_i
+\qquad
+\text{for every }i\in I.
+\end{equation*}
+
+The function \(f\) is called a *choice function* because it chooses one
+element from each set \(X_i\).
+
+In constructive mathematics, the term *inhabited* is often used instead
+of *nonempty*. In classical set theory, however, *nonempty* is the more
+standard terminology.
