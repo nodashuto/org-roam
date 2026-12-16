@@ -1,0 +1,35 @@
+:PROPERTIES:
+:ID:       3573f805-73b3-4dfb-a873-b3f01693f419
+:END:
+#+title: Nonnegative and Positive Matrices
+#+author: GPT-6
+#+filetags: :math:linear-algebra:matrix:
+#+options: toc:nil \n:t
+
+* Nonnegative and Positive Matrices
+
+A matrix \( \mathbf A \) is called a *nonnegative matrix* if all of its
+entries are nonnegative, that is,
+
+\begin{equation*}
+a_{ij}\geq0
+\end{equation*}
+
+for all \(i,j\). We write
+
+\begin{equation*}
+\mathbf A\geq\mathbf0.
+\end{equation*}
+
+Similarly, a matrix \( \mathbf A \) is called a *positive matrix* if all
+of its entries are strictly positive, that is,
+
+\begin{equation*}
+a_{ij}>0
+\end{equation*}
+
+for all \(i,j\). We write
+
+\begin{equation*}
+\mathbf A>\mathbf0.
+\end{equation*}
