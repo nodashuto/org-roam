@@ -1,0 +1,284 @@
+:PROPERTIES:
+:ID:       2362bd34-90a2-4b82-897a-1095541fabac
+:END:
+#+title: Double Cover of SO(3) by SU(2)
+#+author: GPT-6
+#+filetags: :math:group-theory:quaternion:
+#+options: toc:nil \n:t
+
+* Double Cover of \( \mathrm{SO}(3) \) by \( \mathrm{SU}(2) \)
+
+The group of \( 2\times2 \) unitary matrices with determinant \(1\) is denoted by \( \mathrm{SU}(2) \).
+
+There is a surjective homomorphism
+
+\begin{equation*}
+T\colon \mathrm{SU}(2)\to\mathrm{SO}(3)
+\end{equation*}
+
+which is \(2\)-to-\(1\).
+
+The elements of \( \mathrm{SU}(2) \) can be written in the form
+
+\begin{equation*}
+\begin{pmatrix}
+a & b\\
+-\bar{b} & \bar{a}
+\end{pmatrix},
+\end{equation*}
+
+where \(a,b\in\mathbf C\) satisfy
+
+\begin{equation*}
+|a|^2+|b|^2=1.
+\end{equation*}
+
+This group can be identified with the group of unit quaternions. A
+quaternion can be written as
+
+\begin{equation*}
+q=t+xi+yj+zk,
+\end{equation*}
+
+where \(t,x,y,z\in\mathbf R\), with
+
+\begin{equation*}
+t^2+x^2+y^2+z^2=1.
+\end{equation*}
+
+The quaternion units can be identified with \(2\times2\) complex matrices:
+
+\begin{equation*}
+i
+\leftrightarrow
+\begin{pmatrix}
+i & 0\\
+0 & -i
+\end{pmatrix},
+\qquad
+j
+\leftrightarrow
+\begin{pmatrix}
+0 & 1\\
+-1 & 0
+\end{pmatrix},
+\qquad
+k
+\leftrightarrow
+\begin{pmatrix}
+0 & i\\
+i & 0
+\end{pmatrix}.
+\end{equation*}
+
+Thus, \( \mathrm{SU}(2) \) is topologically a \(3\)-sphere:
+
+\begin{equation*}
+\mathrm{SU}(2)\cong S^3.
+\end{equation*}
+
+This makes \( \mathrm{SU}(2) \) easier to visualize than
+\( \mathrm{SO}(3) \).
+
+* Quaternions and Rotations
+
+Quaternions were originally introduced by Hamilton and provide a
+convenient way to describe rotations.
+
+Writing a quaternion as a real part plus a vector part,
+
+\begin{equation*}
+q=t+v,
+\qquad
+t\in\mathbf R,
+\qquad
+v\in\mathbf R^3,
+\end{equation*}
+
+quaternion multiplication is given by
+
+\begin{equation*}
+(t_1+v_1)(t_2+v_2)
+=
+\left(
+t_1t_2-\langle v_1,v_2\rangle
+\right)
++
+\left(
+t_1v_2+t_2v_1+v_1\times v_2
+\right),
+\end{equation*}
+
+where \(v_1\times v_2\) is the usual cross product in \( \mathbf R^3 \).
+
+The vector space \( \mathbf R^3 \) can also be identified with the
+space of traceless skew-Hermitian \(2\times2\) complex matrices:
+
+\begin{equation*}
+\mathbf R^3
+\cong
+\left\{
+X\in\mathbf C^{2\times2}
+\mathrel{}\middle|\mathrel{}
+X^*=-X,\;
+\operatorname{tr}(X)=0
+\right\}.
+\end{equation*}
+
+This space is the Lie algebra \( \mathfrak{su}(2). \)
+
+* The Action of \( \mathrm{SU}(2) \) on \( \mathbf R^3 \)
+
+For a nonzero quaternion \(g\), conjugation gives
+
+\begin{equation*}
+v\in\mathbf R^3
+\quad\mapsto\quad
+gvg^{-1}\in\mathbf R^3.
+\end{equation*}
+
+Therefore, every unit quaternion \(g\in\mathrm{SU}(2)\) defines a linear
+transformation \(T_g\) of \( \mathbf R^3 \) by
+
+\begin{equation*}
+T_g(v)=gvg^{-1}.
+\end{equation*}
+
+This transformation preserves lengths and orientations, so
+
+\begin{equation*}
+T_g\in\mathrm{SO}(3).
+\end{equation*}
+
+If \(u\in\mathbf R^3\) is a unit vector, then
+
+\begin{equation*}
+g=\cos\theta+u\sin\theta
+\end{equation*}
+
+is a unit quaternion, and the corresponding transformation
+\(T_g\) is a rotation about the axis \(u\) through the angle \(2\theta\).
+
+Thus, the map
+
+\begin{equation*}
+T\colon\mathrm{SU}(2)\to\mathrm{SO}(3),
+\qquad
+g\mapsto T_g,
+\end{equation*}
+
+is a surjective homomorphism.
+
+* The Kernel
+
+The kernel of \(T\) consists precisely of
+
+\begin{equation*}
+\ker T=\{1,-1\}.
+\end{equation*}
+
+Indeed, both \(g\) and \(-g\) induce the same rotation:
+
+\begin{equation*}
+(-g)v(-g)^{-1}
+=
+gvg^{-1}.
+\end{equation*}
+
+Therefore, a rotation in \( \mathrm{SO}(3) \) is represented not by a
+single quaternion, but by a pair of unit quaternions
+
+\begin{equation*}
+\{g,-g\}.
+\end{equation*}
+
+Consequently,
+
+\begin{equation*}
+\mathrm{SU}(2)/\{1,-1\}
+\cong
+\mathrm{SO}(3).
+\end{equation*}
+
+Thus, \( \mathrm{SU}(2) \) is a two-sheeted covering space of  \( \mathrm{SO}(3) \).
+
+This covering is nontrivial: there is no continuous way to choose a
+single quaternion representative for every rotation.
+
+* Why the Covering Is Nontrivial
+
+Consider the closed path in \( \mathrm{SO}(3) \) given by rotations
+about a fixed unit vector \(u\):
+
+\begin{equation*}
+\{R_{u,\phi}\}_{0\leq\phi\leq2\pi},
+\end{equation*}
+
+where \(R_{u,\phi}\) denotes rotation through angle \(\phi\) about the
+axis \(u\).
+
+Suppose we choose \(1\in\mathrm{SU}(2)\) to represent the initial
+rotation \(R_{u,0}\).
+
+To continuously lift this path to \( \mathrm{SU}(2) \), we must choose
+
+\begin{equation*}
+g(\phi)
+=
+\cos\frac{\phi}{2}
++
+u\sin\frac{\phi}{2}.
+\end{equation*}
+
+At the beginning of the path,
+
+\begin{equation*}
+g(0)=1.
+\end{equation*}
+
+However, after one complete rotation,
+
+\begin{equation*}
+g(2\pi)
+=
+\cos\pi+u\sin\pi
+=
+-1.
+\end{equation*}
+
+Thus,
+
+\begin{equation*}
+g(0)=1,
+\qquad
+g(2\pi)=-1.
+\end{equation*}
+
+Although the path in \( \mathrm{SO}(3) \) is closed,
+
+\begin{equation*}
+R_{u,0}=R_{u,2\pi},
+\end{equation*}
+
+its lift to \( \mathrm{SU}(2) \) is not closed.
+
+A second full rotation gives
+
+\begin{equation*}
+g(4\pi)=1,
+\end{equation*}
+
+so a \(4\pi\) rotation is required for the lifted path to return to
+its starting point.
+
+This is the geometric meaning of the double cover
+
+\begin{equation*}
+\mathrm{SU}(2)\longrightarrow\mathrm{SO}(3)
+\end{equation*}
+
+and is closely related to the fact that
+
+\begin{equation*}
+\pi_1(\mathrm{SO}(3))\cong\mathbf Z/2\mathbf Z.
+\end{equation*}
