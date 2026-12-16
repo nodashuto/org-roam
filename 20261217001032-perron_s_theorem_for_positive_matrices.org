@@ -1,0 +1,137 @@
+:PROPERTIES:
+:ID:       1eaf0427-dcfc-4a09-b40a-c85cb586f200
+:END:
+#+title: Perron's Theorem for Positive Matrices
+#+author: GPT-6
+#+filetags: :math:linear-algebra:matrix:
+#+options: toc:nil \n:t
+
+Perron's theorem (1907) states the following. It provides important
+insight into the eigenstructure of [[id:3573f805-73b3-4dfb-a873-b3f01693f419][positive matrices]]. A proof of this
+theorem can be found in [127].
+ 
+
+* Perron's Theorem for Positive Matrices
+
+Let \( \mathbf A\in\mathbf C^{n\times n} \) be a positive matrix:
+
+\begin{equation*}
+\mathbf A>\mathbf0.
+\end{equation*}
+
+Let
+
+\begin{equation*}
+r=\rho(\mathbf A)
+\end{equation*}
+
+be the [[id:0dc3517c-80fd-42f1-9d90-150f8010fa28][spectral radius]] of \( \mathbf A \). Perron's theorem (1907) states
+that the following properties hold.
+
+** 1. The spectral radius is strictly positive:
+
+\begin{equation*}
+r>0.
+\end{equation*}
+
+** 2. The spectral radius is an eigenvalue of \( \mathbf A \):
+
+\begin{equation*}
+r\in\sigma(\mathbf A).
+\end{equation*}
+
+The eigenvalue \(r\) is called the *Perron root*.
+
+** 3. The Perron root has algebraic multiplicity one:
+
+\begin{equation*}
+\operatorname{alg\,mult}_{\mathbf A}(r)=1.
+\end{equation*}
+
+Thus, the Perron root is a simple eigenvalue.
+
+** 4. There exists a strictly positive eigenvector \( \mathbf x \) satisfying
+
+\begin{equation*}
+\mathbf A\mathbf x=r\mathbf x,
+\qquad
+\mathbf x>\mathbf0.
+\end{equation*}
+
+** 5. There is a unique normalized positive eigenvector, called the
+*Perron vector*.
+
+It is defined by
+
+\begin{equation*}
+\mathbf A\mathbf p=r\mathbf p,
+\qquad
+\mathbf p>\mathbf0,
+\qquad
+\|\mathbf p\|_1=1.
+\end{equation*}
+
+Moreover, every nonnegative eigenvector of \( \mathbf A \) associated with
+an eigenvalue is a nonnegative scalar multiple of \( \mathbf p \).
+
+** 6. The Perron root is the unique eigenvalue on the spectral circle:
+
+\begin{equation*}
+|\lambda|=r
+\quad\Longrightarrow\quad
+\lambda=r.
+\end{equation*}
+
+In other words, \(r\) is the only eigenvalue of \( \mathbf A \) whose
+modulus equals the spectral radius.
+
+** 7. The Perron root can be characterized by the
+*Collatz--Wielandt formula*:
+
+\begin{equation*}
+r
+=
+\max_{\mathbf x\in\mathcal N}
+f(\mathbf x),
+\end{equation*}
+
+where
+
+\begin{equation*}
+f(\mathbf x)
+=
+\min_{1\leq i\leq n}
+\frac{[\mathbf A\mathbf x]_i}{x_i}
+\end{equation*}
+
+and
+
+\begin{equation*}
+\mathcal N
+=
+\left\{
+\mathbf x\in\mathbf R^n
+\mathrel{}\middle|\mathrel{}
+\mathbf x>\mathbf0
+\right\}.
+\end{equation*}
+
+Equivalently, the Collatz--Wielandt formula can be written as
+
+\begin{equation*}
+r
+=
+\max_{\mathbf x>\mathbf0}
+\min_{1\leq i\leq n}
+\frac{[\mathbf A\mathbf x]_i}{x_i}.
+\end{equation*}
+
+The maximum is attained at the Perron vector \( \mathbf p \), since
+
+\begin{equation*}
+\frac{[\mathbf A\mathbf p]_i}{p_i}
+=
+r
+\end{equation*}
+
+for every \(i\).

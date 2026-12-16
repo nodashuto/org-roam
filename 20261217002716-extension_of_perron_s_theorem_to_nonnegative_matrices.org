@@ -1,0 +1,81 @@
+:PROPERTIES:
+:ID:       aab35c5a-4215-4f14-9a9d-86192870a268
+:END:
+#+title: Extension of Perron's Theorem to Nonnegative Matrices
+#+author: GPT-6
+#+filetags: :math:linear-algebra:matrix:
+#+options: toc:nil \n:t
+
+
+[[id:1eaf0427-dcfc-4a09-b40a-c85cb586f200][Perron's theorem]] can be extended from positive matrices to [[id:3573f805-73b3-4dfb-a873-b3f01693f419][nonnegative matrices]].
+
+* Perron's Theorem for Nonnegative Matrices
+
+Let \( \mathbf A\in\mathbf C^{n\times n} \) be a nonnegative matrix:
+
+\begin{equation*}
+\mathbf A\geq\mathbf0.
+\end{equation*}
+
+Let
+
+\begin{equation*}
+r=\rho(\mathbf A).
+\end{equation*}
+
+Then the following properties hold:
+
+- The spectral radius is an eigenvalue:
+
+\begin{equation*}
+r\in\sigma(\mathbf A).
+\end{equation*}
+
+In this case, \(r=0\) may occur.
+
+- There exists a nonnegative eigenvector \( \mathbf x \) satisfying
+
+\begin{equation*}
+\mathbf A\mathbf x=r\mathbf x,
+\qquad
+\mathbf x\geq\mathbf0,
+\qquad
+\mathbf x\neq\mathbf0.
+\end{equation*}
+
+- The Collatz--Wielandt formula holds.
+
+** Comment
+
+This theorem is the extension of [[id:1eaf0427-dcfc-4a09-b40a-c85cb586f200][Perron's theorem (1907)]] from positive
+matrices to nonnegative matrices without imposing any additional
+assumptions.
+
+However, some of the stronger conclusions of Perron's theorem for
+positive matrices do not necessarily hold for general nonnegative
+matrices.
+
+For example, consider
+
+\begin{equation*}
+\mathbf A=
+\begin{pmatrix}
+0 & 1\\
+0 & 0
+\end{pmatrix}.
+\end{equation*}
+
+For this matrix, Properties 1, 3, and 4 of Perron's theorem for
+positive matrices fail.
+
+On the other hand, consider
+
+\begin{equation*}
+\mathbf A=
+\begin{pmatrix}
+0 & 1\\
+1 & 0
+\end{pmatrix}.
+\end{equation*}
+
+For this matrix, Property 6 also fails.
