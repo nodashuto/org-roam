@@ -1,0 +1,31 @@
+:PROPERTIES:
+:ID:       058b96ad-1255-44f0-93cd-62702fa2e718
+:END:
+#+title: Adjacency Matrix
+#+author: GPT-6
+#+filetags: :math:graph-theory:linear-algebra:
+#+options: toc:nil \n:t
+
+* Adjacency Matrix
+
+The adjacency matrix \( \mathbf L_{n\times n} \) of a graph
+\( \mathcal{G} \) consisting of nodes
+\( \{N_1,N_2,\dots,N_n\} \) is a \( (0,1) \)-matrix satisfying
+
+\begin{equation*}
+l_{ij} =
+\begin{cases}
+1 & \text{if there is an edge from } N_i \text{ to } N_j,\\
+0 & \text{otherwise}.
+\end{cases}
+\end{equation*}
+
+
+If \( \mathcal{G} \) is an undirected graph,
+its adjacency matrix  \( \mathbf{L} \) is symmetric:
+
+\begin{equation*}
+\mathbf{L} = \mathbf{L}^T.
+\end{equation*}
+
+

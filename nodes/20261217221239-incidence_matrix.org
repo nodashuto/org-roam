@@ -1,0 +1,59 @@
+:PROPERTIES:
+:ID:       ad1821fa-60c5-4c29-a032-85029a056ed8
+:END:
+#+title: Incidence Matrix
+#+author: GPT-6
+#+filetags: :math:graph-theory:
+#+options: toc:nil \n:t
+
+* Incidence Matrix
+
+For an undirected graph \( \mathcal{G} \) consisting of nodes
+\( \{N_1,N_2,\dots,N_n\} \) and edges
+\( \{E_1,E_2,\dots,E_k\} \), the incidence matrix
+\( \mathbf{C}_{n\times k} \) is a \( (0,1) \)-matrix defined by
+
+\begin{equation*}
+c_{ij} =
+\begin{cases}
+1 & \text{if node } N_i \text{ is incident to edge } E_j,\\
+0 & \text{otherwise}.
+\end{cases}
+\end{equation*}
+
+If \( \mathcal{G} \) is a directed graph, the incidence matrix is a
+\( (0,-1,1) \)-matrix defined by
+
+\begin{equation*}
+c_{ij} =
+\begin{cases}
+1 & \text{if edge } E_j \text{ is directed toward node } N_i,\\
+-1 & \text{if edge } E_j \text{ is directed away from node } N_i,\\
+0 & \text{if node } N_i \text{ is neither the source nor the target of edge } E_j.
+\end{cases}
+\end{equation*}
+
+There is a direct relationship between the connectivity of a directed
+graph and the rank of its incidence matrix.
+
+* Connectivity and Rank
+
+For a directed graph with \( n \) nodes, the graph is connected if and
+only if its incidence matrix \( \mathbf{C} \) satisfies
+
+\begin{equation*}
+\operatorname{rank}(\mathbf{C}) = n-1.
+\end{equation*}
+
+**Comment.**
+
+For an undirected graph, one can assign an arbitrary direction to each
+edge and treat the graph as a directed graph before applying the above
+result.
+
+Strictly speaking, connectivity is usually defined for undirected
+graphs. Thus, referring to the connectivity of a directed graph may
+seem somewhat unusual. However, the connectivity of the underlying
+undirected graph is independent of the directions assigned to its
+edges. Therefore, the edges may be assigned arbitrary directions
+without affecting the connectivity or the rank condition above.

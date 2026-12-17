@@ -1,0 +1,23 @@
+:PROPERTIES:
+:ID:       9e33042b-1dd5-4795-8afb-4e51f3be41e4
+:END:
+#+title: Graph (discrete mathematics)
+#+author: 
+#+filetags: :math:graph-theory:
+#+options: toc:nil \n:t
+
+* Definitions
+
+A *graph* consists of a set of nodes
+\( \{N_1,N_2,\dots,N_n\} \) and a set of edges connecting pairs of
+nodes.
+
+A *connected graph* is a graph in which there exists a path between
+every pair of nodes.
+
+A *directed graph* is a graph that contains directed edges. If, for
+every pair of nodes \( (N_i,N_k) \), there exists a directed path from
+\(N_i\) to \(N_k\), the graph is called *strongly connected*.
+
+Each graph has useful matrices associated with it, such as [[id:058b96ad-1255-44f0-93cd-62702fa2e718][the ajacency Matrix]] and [[id:ad1821fa-60c5-4c29-a032-85029a056ed8][the incidence Matrix]].
+
