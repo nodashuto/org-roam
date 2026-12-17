@@ -19,6 +19,35 @@ Here is a video link https://www.youtube.com/watch?v=AyhPmypHDEw
   out\manifest.json:3: "short_name": "ORUI",
 #+end_src
 
+* capture templates
+
+#+begin_src
+  org-roam/
+└── nodes/
+    ├── eigenvalue.org
+    ├── spectral-theorem.org
+    └── jordan-form.org
+#+end_src
+
+#+begin_src
+(setq org-roam-capture-templates
+      '(("d" "default" plain
+         "%?"
+         :target
+         (file+head "nodes/%<%Y%m%d%H%M%S>-${slug}.org"
+                    "#+title: ${title}\n#+author: \n#+filetags: \n#+options: toc:nil \\n:t\n\n")
+         :unnarrowed t)))
+
+#+end_src
+
+* Update Database
+
+Run
+#+begin_src 
+M-x org-roam-db-sync
+#+end_src
+in Emacs so the database updates with the new file paths.
+
 * Links
 
 - https://www.orgroam.com/
