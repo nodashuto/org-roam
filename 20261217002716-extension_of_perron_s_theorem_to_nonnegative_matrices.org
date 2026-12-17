@@ -47,7 +47,7 @@ In this case, \(r=0\) may occur.
 
 ** Comment
 
-This theorem is the extension of [[id:1eaf0427-dcfc-4a09-b40a-c85cb586f200][Perron's theorem (1907)]] from positive
+This theorem is the extension of Perron's theorem from positive
 matrices to nonnegative matrices without imposing any additional
 assumptions.
 
