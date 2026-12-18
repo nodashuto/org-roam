@@ -1,0 +1,70 @@
+:PROPERTIES:
+:ID:       ed7668b7-71db-46a8-9fed-156a0eccf66c
+:END:
+#+title: Irreducibility and Connectivity
+#+author: GPT-6
+#+filetags: :math:linear-algebra:matrix:graph-theory:
+#+options: toc:nil \n:
+
+- [[id:9e33042b-1dd5-4795-8afb-4e51f3be41e4][Graph (discrete mathematics)]]
+- [[id:7922a39d-e026-4c86-bdd3-fefb948336b4][Reducible and Irreducible Matrices]]
+
+
+* Theorem (Irreducibility and Connectivity)
+
+A square matrix \( \mathbf{A} \) is irreducible if and only if its
+associated directed graph is strongly connected.
+
+Equivalently, \( \mathbf{A} \) is irreducible if and only if, for every
+pair of indices \( (i,j) \), there exists a path such that
+
+\begin{equation*}
+a_{ik_1}a_{k_1k_2}\cdots a_{k_tj} \neq 0.
+\end{equation*}
+
+This condition is also equivalent to the statement that, for every
+permutation matrix \( \mathbf{P} \),
+
+\begin{equation*}
+\mathbf{P}^T\mathbf{A}\mathbf{P}
+\neq
+\begin{pmatrix}
+\mathbf{X} & \mathbf{Y} \\
+\mathbf{0} & \mathbf{Z}
+\end{pmatrix},
+\qquad
+\text{where } \mathbf{X} \text{ and } \mathbf{Z}
+\text{ are both square matrices}.
+\end{equation*}
+
+
+
+* Comment
+
+Consider the following matrix:
+
+\begin{equation*}
+\mathbf{A}
+=
+\begin{pmatrix}
+0 & 1 & 2 & 0 & 0 \\
+0 & 0 & 0 & 7 & 0 \\
+2 & 0 & 0 & 0 & 0 \\
+0 & 9 & 2 & 0 & 4 \\
+0 & 0 & 0 & 1 & 0
+\end{pmatrix}
+\end{equation*}
+
+Is \( \mathbf{A} \) reducible or irreducible?
+
+It would be inefficient to determine this directly from the definition
+of reducibility. This is because it is not easy to check all possible
+\( 5\times5 \) permutation matrices \( \mathbf{P} \) to determine
+whether one satisfies the required condition.
+
+The theorem above provides a much simpler way to determine this.
+Examining the graph \( \mathcal{G}(\mathbf{A}) \), we can see that it is
+strongly connected. Therefore, \( \mathbf{A} \) is irreducible.
+
+In 1972, Tarjan discovered a linear-time algorithm for finding the
+strongly connected components of a directed graph.

@@ -1,0 +1,36 @@
+:PROPERTIES:
+:ID:       37028325-c4fc-4ced-8312-111d9f276f13
+:END:
+#+title: Symmetric Permutation
+#+author: GPT-6
+#+filetags: :math:linear-algebra:matrix:
+#+options: toc:nil \n:t
+
+* Symmetric Permutation
+
+Let \( \mathbf{P} \) be a permutation matrix, that is, a matrix obtained
+by permuting the rows or columns of the identity matrix \( \mathbf{I} \).
+A matrix product of the form
+
+\begin{equation*}
+\mathbf{P}^T\mathbf{A}\mathbf{P}
+\end{equation*}
+
+is called a *symmetric permutation* of \( \mathbf{A} \).
+
+* Symmetric Permutation and Graphs
+
+This symmetric permutation acts on a given matrix by simultaneously
+permuting its rows and columns in the same way.
+
+In terms of [[id:9e33042b-1dd5-4795-8afb-4e51f3be41e4][graphs]], this corresponds to relabeling the nodes.
+Therefore, the directed graph associated with a matrix is invariant
+under symmetric permutation.
+
+In other words, if \( \mathbf{P} \) is a permutation matrix, then
+
+\begin{equation*}
+\mathcal{G}(\mathbf{P}^T\mathbf{A}\mathbf{P})
+=
+\mathcal{G}(\mathbf{A}).
+\end{equation*}

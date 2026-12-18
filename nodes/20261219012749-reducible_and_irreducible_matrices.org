@@ -1,0 +1,56 @@
+:PROPERTIES:
+:ID:       7922a39d-e026-4c86-bdd3-fefb948336b4
+:END:
+#+title: Reducible and Irreducible Matrices
+#+author: GPT-6
+#+filetags: :math:linear-algebra:matrix:graph-theory:
+#+options: toc:nil \n:t
+
+* Reducible and Irreducible Matrices
+
+For a matrix \( \mathbf{A}_{n\times n} \), if there exists a permutation matrix \( \mathbf{P} \) such that
+
+\begin{equation*}
+\mathbf{P}^T\mathbf{AP}
+=
+\begin{pmatrix}
+\mathbf{X} & \mathbf{Y} \\
+\mathbf{0} & \mathbf{Z}
+\end{pmatrix},
+\qquad
+\text{where } \mathbf{X} \text{ and } \mathbf{Z}
+\text{ are both square matrices},
+\end{equation*}
+
+
+then  \( \mathbf{A} \) is called a reducible matrix.
+
+Conversely, a matrix that is not reducible is called an irreducible
+matrix.
+
+There is a close relationship between the irreducibility (or
+reducibility) of a matrix and the strong connectivity (or lack thereof)
+of a graph.
+
+
+既約性と連結性
+
+* 定理
+任意の正方行列\( \mathbf{A} \)が既約である必要十分条件は,
+その有向グラフが強連結であること.
+すなわち, \( \mathbf{A} \)が既約であるための必要十分条件は,
+任意の添字の組\( (i, j) \)に対して\( \mathbf{A} \)の成分の積 \( a_{ik_1}a_{k_1 k_2}\cdots a_{k_t j} \neq 0 \) を満たすような道が存在することである.
+また, この条件は\( \mathbf{A} \)が任意の置換行列\( \mathbf{P} \)に対して次式を満たすということと等価である. 
+
+\begin{equation*}
+\mathbf{P}^T\mathbf{AP}
+\neq
+\begin{pmatrix}
+\mathbf{X} & \mathbf{Y} \\
+\mathbf{0} & \mathbf{Z}
+\end{pmatrix},
+\qquad
+\text{where } \mathbf{X} \text{ and } \mathbf{Z}
+\text{ are both square matrices},
+\end{equation*}
+
