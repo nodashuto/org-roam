@@ -15,5 +15,5 @@
   - ~#+AUTHOR: Gemini (Auto)~
   - ~#+OPTIONS: toc:nil num:t~
 - *Structure & Lists:* Top-level ~*~ headings and ~-~ bullet points, with *bold* or /italic/ Org emphasis where appropriate.
-- *Math Delimiters:* Inline ~\( ... \)~ and display ~\[ ... \]~ instead of ~$~ or ~$$~.
+- *Math Delimiters:* Inline ~\( ... \)~ and display ~\[ ... \]~ or ~\begin{equation*} ... \end{equation*}~ instead of ~$~ or ~$$~.
 
