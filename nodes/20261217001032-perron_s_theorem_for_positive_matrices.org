@@ -135,3 +135,7 @@ r
 \end{equation*}
 
 for every \(i\).
+
+* references
+
+- [127] Carl D. Meyer, *Matrix Analysis and Applied Linear Algebra*, SIAM, Philadelphia, 2000. 
