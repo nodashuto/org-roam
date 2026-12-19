@@ -1,0 +1,17 @@
+:PROPERTIES:
+:ID:       c8ba0111-65d4-4ac6-9bea-9417699a4f75
+:END:
+#+title: Constant-Acceleration Motion as a Maclaurin Expansion
+#+AUTHOR: Gemini (Auto)
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :physics:math:kinematics:maclaurin:
+
+The formula for uniformly accelerated rectilinear motion (constant-acceleration linear motion) is just a Maclaurin expansion.
+
+\begin{equation*}
+x(t) = x(0) + x'(0)t + \frac{x''(0)}{2!}t^2 + \frac{x^{(3)}(c)}{3!}t^3, \quad 0 < c < t, \quad \frac{x^{(3)}(c)}{3!}t^3 = 0
+\end{equation*}
+
+\begin{equation*}
+x(t) = x_0 + v_0 t + \frac{1}{2}at^2
+\end{equation*}

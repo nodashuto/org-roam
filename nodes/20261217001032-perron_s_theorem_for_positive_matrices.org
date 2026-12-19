@@ -42,7 +42,7 @@ r\in\sigma(\mathbf A).
 
 The eigenvalue \(r\) is called the *Perron root*.
 
-** 3. The Perron root has algebraic multiplicity one:
+** 3. The Perron root has [[id:3f196b60-f753-4d83-a92b-b0d1b38d16a4][algebraic multiplicity]] one:
 
 \begin{equation*}
 \operatorname{alg\,mult}_{\mathbf A}(r)=1.

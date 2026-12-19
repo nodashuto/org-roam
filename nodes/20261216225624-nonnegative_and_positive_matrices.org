@@ -1,4 +1,4 @@
-1:PROPERTIES:
+:PROPERTIES:
 :ID:       3573f805-73b3-4dfb-a873-b3f01693f419
 :END:
 #+title: Nonnegative and Positive Matrices
