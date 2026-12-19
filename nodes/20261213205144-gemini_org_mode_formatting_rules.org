@@ -4,16 +4,16 @@
 #+title: Gemini-Org-Mode-Formatting-Rules
 #+AUTHOR: Gemini (Auto)
 #+OPTIONS: toc:nil num:t
-
-
+#+FILETAGS: :org-mode:
 
 * Org-Mode Export Settings
-
+- File Language: English
 - *Output Wrapper:* Fenced ~org~ code block (```org) so raw syntax is preserved and easy to copy-paste.
 - *Document Headers:*
   - ~#+TITLE:~
-  - ~#+AUTHOR: Gemini (Auto)~
+  - ~#+AUTHOR:~ (insert your own LLM name and model version)
   - ~#+OPTIONS: toc:nil num:t~
+  - ~#+FILETAGS:~ (default to topic-specific tags such as ~:math:physics:chemistry:engineering:~ instead of leaving it blank)
 - *Structure & Lists:* Top-level ~*~ headings and ~-~ bullet points, with *bold* or /italic/ Org emphasis where appropriate.
 - *Math Delimiters:* Inline ~\( ... \)~ and display ~\[ ... \]~ or ~\begin{equation*} ... \end{equation*}~ instead of ~$~ or ~$$~.
-
+- *Notation Correction:* Correct mathematical or technical notation if needed.
