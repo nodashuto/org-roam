@@ -1,0 +1,43 @@
+:PROPERTIES:
+:ID:       f01a79bd-568a-46e2-b080-b085ed2eda2f
+:END:
+#+title: Perron--Frobenius Theorem
+#+AUTHOR: Gemini (auto)
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:linear-algebra:matrix-analysis:
+
+[[id:7922a39d-e026-4c86-bdd3-fefb948336b4][Reducible and Irreducible Matrices]]
+
+
+* Perron--Frobenius Theorem
+If \( \mathbf{A} \in \mathbb{R}_{\ge 0}^{n \times n} \) (an \( n \times n \) nonnegative matrix) is irreducible, then the following properties hold:
+
+- *Property 1:* \( r = \rho(\mathbf{A}) \) , where \( \rho(\mathbf{A}) \) is the spectral radius of \( \mathbf{A} \).
+- *Property 2:* \( r \in \sigma(\mathbf{A}) \) (the Perron root belongs to the spectrum of \( \mathbf{A} \)).
+- *Property 3:* \( \operatorname{alg\,mult}_{\mathbf{A}}(r) = 1 \) (the Perron root is a simple root, i.e., has algebraic multiplicity \( 1 \)).
+- *Property 4:* There exists a strictly positive eigenvector \( \mathbf{x} > \mathbf{0} \) satisfying \( \mathbf{A}\mathbf{x} = r\mathbf{x} \).
+- *Property 5:* The /Perron vector/ is the unique vector defined by
+  \begin{equation*}
+    \mathbf{A}\mathbf{p} = r\mathbf{p}, \quad \mathbf{p} > \mathbf{0}, \quad \text{and} \quad \|\mathbf{p}\|_1 = 1.
+  \end{equation*}
+  Furthermore, regardless of the eigenvalue, no nonnegative eigenvector of \( \mathbf{A} \) exists other than positive scalar multiples of \( \mathbf{p} \) (equivalently, any nonzero nonnegative eigenvector corresponds to \( r \) and is a scalar multiple of \( \mathbf{p} \)).
+- *Property 6:* \( r \) is /not necessarily/ the unique eigenvalue of \( \mathbf{A} \) on the spectral circle \( \{ z \in \mathbb{C} : |z| = r \} \) .
+- *Property 7 (Collatz--Wielandt formula):*
+  \begin{equation*}
+    r = \max_{\mathbf{x} \in \mathcal{N}} f(\mathbf{x}),
+  \end{equation*}
+  where 
+  \begin{equation*}
+    f(\mathbf{x}) = \min_{\substack{1 \le i \le n \\ x_i \neq 0}} \frac{[\mathbf{A}\mathbf{x}]_i}{x_i}
+    \quad \text{and} \quad
+    \mathcal{N} = \{ \mathbf{x} \in \mathbb{R}^n \mid \mathbf{x} \ge \mathbf{0} \text{ and } \mathbf{x} \neq \mathbf{0} \}.
+  \end{equation*}
+
+
+* Frobenius's Contribution
+Frobenius's major contribution was identifying that when zero entries appear in a positive matrix,
+Properties 1, 3, 4, and 6 of [[id:1eaf0427-dcfc-4a09-b40a-c85cb586f200][Perron's theorem for positive matrices]] can fail---and that the cause lies in the /positions/ of those zero entries rather than their mere presence.
+
+- If the matrix is irreducible, Properties 1, 3, and 4 are preserved (see the companion Perron--Frobenius note for exact statements, where \( r = \rho(\mathbf{A}) \) is simple with algebraic multiplicity \( 1 \) and admits a strictly positive eigenvector).
+- Irreducibility alone is not enough to preserve Property 6: \( r = \rho(\mathbf{A}) \) may fail to be the unique eigenvalue on the spectral circle \( \{ z \in \mathbb{C} : |z| = r \} \) (for instance, in the periodic / reducible-to-imprimitive case).
+
