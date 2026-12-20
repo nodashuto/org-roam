@@ -1,0 +1,25 @@
+:PROPERTIES:
+:ID:       fbb15bd1-a151-49ea-b880-dab7f56311b5
+:END:
+#+title: PageRank Equation
+#+AUTHOR: Gemini
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:computer_science:graphs:
+
+* PageRank Equation
+
+The stationary-distribution form of the PageRank equation is:
+
+\begin{equation*}
+\boldsymbol{\pi}^{\mathsf{T}} = \boldsymbol{\pi}^{\mathsf{T}} \bigl( \alpha \mathbf{S} + (1 - \alpha) \mathbf{E} \bigr)
+\end{equation*}
+
+- \(\boldsymbol{\pi}^{\mathsf{T}}\) is the transpose of the PageRank row vector (stationary distribution).
+- \(\alpha \in [0, 1]\) is the damping factor (teleportation probability complement).
+- \(\mathbf{S}\) is the stochastic transition matrix obtained from the hyperlink graph after handling dangling nodes.
+- \(\mathbf{E} = \frac{1}{n} \mathbf{e}\mathbf{e}^{\mathsf{T}}\) (or \(\mathbf{e}\mathbf{v}^{\mathsf{T}}\)) is the rank-one teleportation matrix, where \(\mathbf{e}\) is the all-ones column vector and \(\mathbf{v}\) is a personalization distribution vector.
+
+* Notation Notes
+
+- The original input uses \(\pi^T = \pi^T(\alpha S + (1-\alpha)E)\), which is mathematically valid; boldface vectors/matrices (\(\boldsymbol{\pi}\), \(\mathbf{S}\), \(\mathbf{E}\)) and an upright transpose symbol (\(\mathsf{T}\)) are used here for clarity.
+- Ensure \(\boldsymbol{\pi}\) is normalized so that \(\boldsymbol{\pi}^{\mathsf{T}}\mathbf{e} = 1\) and \(\mathbf{S}\) is row-stochastic (with dangling rows replaced by \(\frac{1}{n}\mathbf{e}^{\mathsf{T}}\) or \(\mathbf{v}^{\mathsf{T}}\)).
