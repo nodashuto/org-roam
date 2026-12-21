@@ -1,0 +1,71 @@
+:PROPERTIES:
+:ID:       b647bc31-8000-4359-beeb-520fe54f6a69
+:END:
+#+title: Leibniz's Integral Rule
+#+AUTHOR: Gemini 
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:calculus:analysis:integration:
+
+
+[[id:c8cc841c-1cf2-466c-bc33-83c74a359644][Feynman's Trick (Differentiation Under the Integral Sign)]]
+
+* Setup 
+Let \( f \) be a function with domain the rectangle \( R = \{ (x, t) \mid a \leq x \leq b,\, c \leq t \leq d \} \subset \mathbb{R}^2 \) and codomain \( \mathbb{R} \).
+Let \( I \) be the interval \( \{ x \mid a \leq x \leq b \} \), and define
+\begin{equation*}
+\phi(t) = \int_a^b f(x,t)\,dx.
+\end{equation*}
+* *Theorem 1 (Leibniz's Rule):*
+Suppose that \( f \) and \( \frac{\partial f}{\partial t} \) are continuous on \( R \), and \( \phi \) is defined as above. Then
+\begin{equation*}
+\frac{d}{dt} \int_a^b f(x,t)\,dx = \int_a^b \frac{\partial f(x,t)}{\partial t}\,dx, \quad c < t < d
+\end{equation*}
+
+
+* Proof
+Fix \( t \in [c,d] \) and choose \( h \neq 0 \) such that \( t + h \in [c,d] \).
+Form the difference quotient for \( \phi \) and combine the integrals by linearity:
+\begin{equation*}
+\frac{\phi(t+h) - \phi(t)}{h}
+= \frac{1}{h} \left( \int_a^b f(x, t+h)\,dx - \int_a^b f(x,t)\,dx \right)
+= \int_a^b \frac{f(x, t+h) - f(x,t)}{h}\,dx.
+\end{equation*}
+
+Subtract the desired right-hand side \( \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx \) and apply the triangle inequality for integrals:
+\begin{equation*}
+\left| \frac{\phi(t+h) - \phi(t)}{h} - \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx \right|
+\leq \int_a^b \left| \frac{f(x, t+h) - f(x,t)}{h} - \frac{\partial f}{\partial t}(x,t) \right| dx.
+\end{equation*}
+
+For each fixed \( x \in [a,b] \), apply the /Mean Value Theorem/ to the function \( s \mapsto f(x,s) \) on the closed interval between \( t \) and \( t+h \). There exists \( \xi(x,h) \) strictly between \( t \) and \( t+h \) such that:
+\begin{equation*}
+\frac{f(x, t+h) - f(x,t)}{h} = \frac{\partial f}{\partial t}\bigl(x, \xi(x,h)\bigr).
+\end{equation*}
+
+Note that \( |\xi(x,h) - t| < |h| \) for every \( x \in [a,b] \).
+
+Since \( R = [a,b] \times [c,d] \) is compact and \( \frac{\partial f}{\partial t} \) is continuous on \( R \), \( \frac{\partial f}{\partial t} \) is /uniformly continuous/ on \( R \) (by the Heine–Cantor theorem).
+Let \( \varepsilon > 0 \) be arbitrary. By uniform continuity, there exists \( \delta > 0 \) such that for all \( (x_1, t_1), (x_2, t_2) \in R \),
+\begin{equation*}
+\sqrt{(x_1 - x_2)^2 + (t_1 - t_2)^2} < \delta \implies \left| \frac{\partial f}{\partial t}(x_1, t_1) - \frac{\partial f}{\partial t}(x_2, t_2) \right| < \frac{\varepsilon}{b - a}.
+\end{equation*}
+(If \( a = b \), both sides of the theorem are identically \( 0 \) and the claim holds trivially.)
+Now take any \( h \) with \( 0 < |h| < \delta \) and \( t + h \in [c,d] \). Then for all \( x \in [a,b] \),
+\begin{equation*}
+\sqrt{(x - x)^2 + \bigl(\xi(x,h) - t\bigr)^2} = |\xi(x,h) - t| < |h| < \delta,
+\end{equation*}
+so
+\begin{equation*}
+\left| \frac{\partial f}{\partial t}\bigl(x, \xi(x,h)\bigr) - \frac{\partial f}{\partial t}(x,t) \right| < \frac{\varepsilon}{b - a}.
+\end{equation*}
+Substituting back into the integral inequality gives:
+\begin{equation*}
+\left| \frac{\phi(t+h) - \phi(t)}{h} - \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx \right|
+\leq \int_a^b \frac{\varepsilon}{b - a}\,dx
+= \varepsilon.
+\end{equation*}
+Since \( \varepsilon > 0 \) was arbitrary, taking the limit as \( h \to 0 \) yields
+\begin{equation*}
+\phi'(t) = \lim_{h \to 0} \frac{\phi(t+h) - \phi(t)}{h} = \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx.
+\end{equation*}
+This completes the proof. \(\square\)
