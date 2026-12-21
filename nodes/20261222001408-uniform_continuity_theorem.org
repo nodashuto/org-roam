@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID:       4a03699f-d817-4756-b062-b4e26da05678
+:END:
+#+title: Uniform Continuity Theorem
+#+AUTHOR: GPT-6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:analysis:real-analysis:continuity:
+
+* Theorem 
+
+If \( f \) is continuous on the closed interval
+\(
+I = \{x \mid a \leq x \leq b\},
+\)
+then \( f \) is [[id:fc5cd072-cd63-4637-a21d-4f8f98223c8a][uniformly continuous]] on \( I \).
