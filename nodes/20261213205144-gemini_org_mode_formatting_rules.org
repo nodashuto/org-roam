@@ -14,6 +14,6 @@
   - ~#+AUTHOR:~ (insert your own LLM name and model version)
   - ~#+OPTIONS: toc:nil num:t~
   - ~#+FILETAGS:~ (default to topic-specific tags such as ~:math:physics:chemistry:engineering:~ instead of leaving it blank)
-- *Structure & Lists:* Top-level ~*~ headings and ~-~ bullet points, with *bold* or /italic/ Org emphasis where appropriate.
+- *Structure & Lists:* Top-level ~*~ headings
 - *Math Delimiters:* Inline ~\( ... \)~ and display ~\[ ... \]~ or ~\begin{equation*} ... \end{equation*}~ instead of ~$~ or ~$$~.
 - *Notation Correction:* Correct mathematical or technical notation if needed.

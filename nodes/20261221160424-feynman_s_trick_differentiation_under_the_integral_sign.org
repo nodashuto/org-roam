@@ -14,3 +14,5 @@ If \( f(x,t) \) and \( \frac{\partial f(x,t)}{\partial t} \) are continuous in b
 \frac{d}{dt} \int_a^b f(x,t)\,dx = \int_a^b \frac{\partial f(x,t)}{\partial t}\,dx
 \end{equation*}
 
+* References
+- Zaharia Burghelea, "Feynman's Trick," [[https://zackyzz.github.io/feynman]]
