@@ -6,14 +6,17 @@
 #+OPTIONS: toc:nil num:t
 #+FILETAGS: :org-mode:
 
-* Org-Mode Export Settings
+* Org-Mode Export Settings Instructions
 - File Language: English
+- Translate a handed draft if it is written in Japanese. 
 - *Output Wrapper:* Fenced ~org~ code block (```org) so raw syntax is preserved and easy to copy-paste.
 - *Document Headers:*
   - ~#+TITLE:~
-  - ~#+AUTHOR:~ (insert your own LLM name and model version)
+  - ~#+AUTHOR:~ (insert your own LLM name)
   - ~#+OPTIONS: toc:nil num:t~
   - ~#+FILETAGS:~ (default to topic-specific tags such as ~:math:physics:chemistry:engineering:~ instead of leaving it blank)
 - *Structure & Lists:* Top-level ~*~ headings
 - *Math Delimiters:* Inline ~\( ... \)~ and display ~\[ ... \]~ or ~\begin{equation*} ... \end{equation*}~ instead of ~$~ or ~$$~.
-- *Notation Correction:* Correct mathematical or technical notation if needed.
+- if needed correct typo mathematical or technical notation .
+- Don't Use org built-in tables or embed images.
+  
