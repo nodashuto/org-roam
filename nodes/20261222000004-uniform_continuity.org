@@ -1,0 +1,20 @@
+:PROPERTIES:
+:ID:       fc5cd072-cd63-4637-a21d-4f8f98223c8a
+:END:
+#+title: Uniform Continuity
+#+AUTHOR: GPT-6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :mathematics:analysis:real-analysis:continuity:
+
+* Definition
+
+A function \( f \) with domain \( S \) is said to be *uniformly continuous* on \( S \) if and only if for every \( \varepsilon > 0 \) there is a \( \delta > 0 \) such that
+\begin{equation*}
+|f(x_1)-f(x_2)| < \varepsilon
+\end{equation*}
+whenever
+\begin{equation*}
+|x_1-x_2| < \delta,
+\end{equation*}
+and \( x_1, x_2 \) are in \( S \).
+The important condition of uniform continuity states that the same value of \( \delta \) holds for all \( x_1, x_2 \) in \( S \). 
