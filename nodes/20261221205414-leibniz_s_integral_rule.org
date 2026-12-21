@@ -2,70 +2,103 @@
 :ID:       b647bc31-8000-4359-beeb-520fe54f6a69
 :END:
 #+title: Leibniz's Integral Rule
-#+AUTHOR: Gemini 
+#+AUTHOR: Claude, Gemini
 #+OPTIONS: toc:nil num:t
 #+FILETAGS: :math:calculus:analysis:integration:
 
 
 [[id:c8cc841c-1cf2-466c-bc33-83c74a359644][Feynman's Trick (Differentiation Under the Integral Sign)]]
 
-* Setup 
-Let \( f \) be a function with domain the rectangle \( R = \{ (x, t) \mid a \leq x \leq b,\, c \leq t \leq d \} \subset \mathbb{R}^2 \) and codomain \( \mathbb{R} \).
-Let \( I \) be the interval \( \{ x \mid a \leq x \leq b \} \), and define
-\begin{equation*}
-\phi(t) = \int_a^b f(x,t)\,dx.
-\end{equation*}
-* *Theorem 1 (Leibniz's Rule):*
-Suppose that \( f \) and \( \frac{\partial f}{\partial t} \) are continuous on \( R \), and \( \phi \) is defined as above. Then
-\begin{equation*}
-\frac{d}{dt} \int_a^b f(x,t)\,dx = \int_a^b \frac{\partial f(x,t)}{\partial t}\,dx, \quad c < t < d
-\end{equation*}
+[[id:fc5cd072-cd63-4637-a21d-4f8f98223c8a][Uniform Continuity]]
 
+#+TITLE: Leibniz's Rule for Differentiating under the Integral Sign
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:analysis:calculus:
+
+* Setup
+
+Let \( f \) be a real-valued function defined on the rectangle
+\begin{equation*}
+R = \{(x,t) \mid a \leq x \leq b,\; c \leq t \leq d\} \subset \mathbb{R}^2,
+\end{equation*}
+where \( a < b \) and \( c < d \). Let \( J = [c,d] \), and define \( \varphi \colon J \to \mathbb{R} \) by
+\begin{equation*}
+\varphi(t) = \int_a^b f(x,t)\,dx.
+\end{equation*}
+Since \( f \) is continuous on \( R \) (see the hypotheses below), the integrand is continuous in \( x \) for each fixed \( t \), so \( \varphi \) is well defined.
+
+* Theorem 1 (Leibniz's Rule)
+
+Suppose that \( f \) and \( \frac{\partial f}{\partial t} \) are continuous on \( R \). Then \( \varphi \) is differentiable on \( (c,d) \), and
+\begin{equation*}
+\frac{d}{dt} \int_a^b f(x,t)\,dx = \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx, \qquad c < t < d.
+\end{equation*}
 
 * Proof
-Fix \( t \in [c,d] \) and choose \( h \neq 0 \) such that \( t + h \in [c,d] \).
-Form the difference quotient for \( \phi \) and combine the integrals by linearity:
+
+Fix \( t \in (c,d) \). For \( h \neq 0 \) with \( t + h \in J \), linearity of the integral gives
 \begin{equation*}
-\frac{\phi(t+h) - \phi(t)}{h}
-= \frac{1}{h} \left( \int_a^b f(x, t+h)\,dx - \int_a^b f(x,t)\,dx \right)
-= \int_a^b \frac{f(x, t+h) - f(x,t)}{h}\,dx.
+\frac{\varphi(t+h) - \varphi(t)}{h} = \frac{1}{h} \int_a^b \bigl( f(x,t+h) - f(x,t) \bigr)\,dx.
 \end{equation*}
 
-Subtract the desired right-hand side \( \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx \) and apply the triangle inequality for integrals:
+** Step 1: Rewrite the integrand
+
+For each fixed \( x \in [a,b] \), the map \( z \mapsto f(x,z) \) is continuously differentiable on \( J \). By the Fundamental Theorem of Calculus (valid for either sign of \( h \), with oriented integrals),
 \begin{equation*}
-\left| \frac{\phi(t+h) - \phi(t)}{h} - \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx \right|
-\leq \int_a^b \left| \frac{f(x, t+h) - f(x,t)}{h} - \frac{\partial f}{\partial t}(x,t) \right| dx.
+f(x,t+h) - f(x,t) = \int_t^{t+h} \frac{\partial f}{\partial t}(x,z)\,dz.
+\end{equation*}
+Hence
+\begin{equation*}
+\frac{\varphi(t+h) - \varphi(t)}{h} = \frac{1}{h} \int_a^b \int_t^{t+h} \frac{\partial f}{\partial t}(x,z)\,dz\,dx.
 \end{equation*}
 
-For each fixed \( x \in [a,b] \), apply the /Mean Value Theorem/ to the function \( s \mapsto f(x,s) \) on the closed interval between \( t \) and \( t+h \). There exists \( \xi(x,h) \) strictly between \( t \) and \( t+h \) such that:
+** Step 2: Write the candidate limit in the same form
+
+Because the integrand below does not depend on \( z \),
 \begin{equation*}
-\frac{f(x, t+h) - f(x,t)}{h} = \frac{\partial f}{\partial t}\bigl(x, \xi(x,h)\bigr).
+\frac{1}{h} \int_t^{t+h} \frac{\partial f}{\partial t}(x,t)\,dz = \frac{\partial f}{\partial t}(x,t),
+\end{equation*}
+and therefore
+\begin{equation*}
+\int_a^b \frac{\partial f}{\partial t}(x,t)\,dx = \frac{1}{h} \int_a^b \int_t^{t+h} \frac{\partial f}{\partial t}(x,t)\,dz\,dx.
+\end{equation*}
+Subtracting this from the expression in Step 1 gives
+\begin{equation*}
+\frac{\varphi(t+h) - \varphi(t)}{h} - \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx
+= \frac{1}{h} \int_a^b \int_t^{t+h} \left( \frac{\partial f}{\partial t}(x,z) - \frac{\partial f}{\partial t}(x,t) \right) dz\,dx.
 \end{equation*}
 
-Note that \( |\xi(x,h) - t| < |h| \) for every \( x \in [a,b] \).
+** Step 3: Uniform continuity
 
-Since \( R = [a,b] \times [c,d] \) is compact and \( \frac{\partial f}{\partial t} \) is continuous on \( R \), \( \frac{\partial f}{\partial t} \) is /uniformly continuous/ on \( R \) (by the Heine–Cantor theorem).
-Let \( \varepsilon > 0 \) be arbitrary. By uniform continuity, there exists \( \delta > 0 \) such that for all \( (x_1, t_1), (x_2, t_2) \in R \),
+The set \( R \) is closed and bounded, hence compact, and \( \frac{\partial f}{\partial t} \) is continuous on \( R \). By the Heine--Cantor theorem, \( \frac{\partial f}{\partial t} \) is uniformly continuous on \( R \). Thus, given \( \varepsilon > 0 \), there exists \( \delta > 0 \) such that
 \begin{equation*}
-\sqrt{(x_1 - x_2)^2 + (t_1 - t_2)^2} < \delta \implies \left| \frac{\partial f}{\partial t}(x_1, t_1) - \frac{\partial f}{\partial t}(x_2, t_2) \right| < \frac{\varepsilon}{b - a}.
+\left| \frac{\partial f}{\partial t}(x,z) - \frac{\partial f}{\partial t}(x,t) \right| < \frac{\varepsilon}{b-a}
 \end{equation*}
-(If \( a = b \), both sides of the theorem are identically \( 0 \) and the claim holds trivially.)
-Now take any \( h \) with \( 0 < |h| < \delta \) and \( t + h \in [c,d] \). Then for all \( x \in [a,b] \),
+for all \( x \in [a,b] \) and all \( z \in J \) with \( |z - t| < \delta \). The key point is that \( \delta \) does not depend on \( x \).
+
+** Step 4: The estimate
+
+Let \( 0 < |h| < \delta \) with \( t + h \in J \). Every \( z \) between \( t \) and \( t+h \) satisfies \( |z - t| < \delta \), so for each \( x \in [a,b] \),
 \begin{equation*}
-\sqrt{(x - x)^2 + \bigl(\xi(x,h) - t\bigr)^2} = |\xi(x,h) - t| < |h| < \delta,
+\left| \int_t^{t+h} \left( \frac{\partial f}{\partial t}(x,z) - \frac{\partial f}{\partial t}(x,t) \right) dz \right|
+\leq |h| \cdot \frac{\varepsilon}{b-a}.
 \end{equation*}
-so
+Integrating over \( x \in [a,b] \) and using Step 2,
 \begin{equation*}
-\left| \frac{\partial f}{\partial t}\bigl(x, \xi(x,h)\bigr) - \frac{\partial f}{\partial t}(x,t) \right| < \frac{\varepsilon}{b - a}.
-\end{equation*}
-Substituting back into the integral inequality gives:
-\begin{equation*}
-\left| \frac{\phi(t+h) - \phi(t)}{h} - \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx \right|
-\leq \int_a^b \frac{\varepsilon}{b - a}\,dx
+\left| \frac{\varphi(t+h) - \varphi(t)}{h} - \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx \right|
+\leq \frac{1}{|h|} \cdot (b-a) \cdot |h| \cdot \frac{\varepsilon}{b-a}
 = \varepsilon.
 \end{equation*}
-Since \( \varepsilon > 0 \) was arbitrary, taking the limit as \( h \to 0 \) yields
+
+** Conclusion
+
+Since \( \varepsilon > 0 \) was arbitrary, the difference quotient converges as \( h \to 0 \), and
 \begin{equation*}
-\phi'(t) = \lim_{h \to 0} \frac{\phi(t+h) - \phi(t)}{h} = \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx.
+\varphi'(t) = \lim_{h \to 0} \frac{\varphi(t+h) - \varphi(t)}{h} = \int_a^b \frac{\partial f}{\partial t}(x,t)\,dx.
 \end{equation*}
-This completes the proof. \(\square\)
+As \( t \in (c,d) \) was arbitrary, this proves the theorem. \qquad \( \blacksquare \)
+
+* Remark
+
+The same argument, applied with \( h \) restricted to one side, shows that \( \varphi \) has one-sided derivatives at the endpoints \( t = c \) and \( t = d \), given by the same formula.

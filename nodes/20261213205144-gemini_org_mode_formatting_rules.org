@@ -6,6 +6,8 @@
 #+OPTIONS: toc:nil num:t
 #+FILETAGS: :org-mode:
 
+This is instruction for exporting org file.
+
 * Org-Mode Export Settings Instructions
 - File Language: English
 - Translate a handed draft if it is written in Japanese. 
@@ -16,7 +18,7 @@
   - ~#+OPTIONS: toc:nil num:t~
   - ~#+FILETAGS:~ (default to topic-specific tags such as ~:math:physics:chemistry:engineering:~ instead of leaving it blank)
 - *Structure & Lists:* Top-level ~*~ headings
-- *Math Delimiters:* Inline ~\( ... \)~ and display ~\[ ... \]~ or ~\begin{equation*} ... \end{equation*}~ instead of ~$~ or ~$$~.
-- if needed correct typo mathematical or technical notation .
+- *Math Delimiters:* Inline ~\( ... \)~ and display ~\begin{equation*} ... \end{equation*}~ instead of ~$~ or ~$$~.
+- if needed correct typo mathematical or technical notation, correct malformed delimiters.
 - Don't Use org built-in tables or embed images.
   

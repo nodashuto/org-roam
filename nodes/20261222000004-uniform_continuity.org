@@ -4,7 +4,7 @@
 #+title: Uniform Continuity
 #+AUTHOR: GPT-6
 #+OPTIONS: toc:nil num:t
-#+FILETAGS: :mathematics:analysis:real-analysis:continuity:
+#+FILETAGS: :math:analysis:real-analysis:continuity:
 
 * Definition
 
