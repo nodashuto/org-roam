@@ -1,0 +1,16 @@
+:PROPERTIES:
+:ID:       c8cc841c-1cf2-466c-bc33-83c74a359644
+:END:
+#+title: Feynman's Trick (Differentiation Under the Integral Sign)
+#+AUTHOR: Gemini (auto)
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:calculus:integration:
+
+* Feynman's Trick
+- How to differentiate a coefficient (parameter) under the integral sign.
+
+If \( f(x,t) \) and \( \frac{\partial f(x,t)}{\partial t} \) are continuous in both variables on \( [a,b] \), then the following holds:
+\begin{equation*}
+\frac{d}{dt} \int_a^b f(x,t)\,dx = \int_a^b \frac{\partial f(x,t)}{\partial t}\,dx
+\end{equation*}
+
