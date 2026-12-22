@@ -74,8 +74,8 @@ The integrand on the right equals the difference quotient of \( f \), so it is i
 The partial derivatives with respect to \( y \) and \( z \) are continuous because \( f \) is continuous. The partial derivative with respect to \( t \) is continuous in \( (t,y,z) \) because \( \frac{\partial f}{\partial t} \) is uniformly continuous and bounded on \( R \). Therefore \( F \) is of class \( C^1 \), and the chain rule gives
 \begin{equation*}
 \phi'(t)
-= \frac{\partial F}{\partial t}
-\frac{\partial F}{\partial y}\,\alpha'(t)
+= \frac{\partial F}{\partial t} +
+\frac{\partial F}{\partial y}\,\alpha'(t) +
 \frac{\partial F}{\partial z}\,\beta'(t),
 \end{equation*}
 where the partial derivatives are evaluated at \( \bigl(t,\alpha(t),\beta(t)\bigr) \). Substituting them yields
@@ -86,3 +86,18 @@ where the partial derivatives are evaluated at \( \bigl(t,\alpha(t),\beta(t)\big
 \int_{\alpha(t)}^{\beta(t)} \frac{\partial f}{\partial t}(x,t)\,dx.
 \end{equation*}
 This completes the proof.
+
+
+* general
+
+ ライプニッツの積分法則 (広義積分)
+関数 \( f \), \( \frac{\partial f}{\partial t} \) は \( [a,\infty)\times[c,d] \) 上連続とする.
+各 \( t\in[c,d] \) で \( \varphi(t)=\int_a^{\infty} f(x,t)\,dx \) は収束し,
+\( \int_a^{\infty}g(x)\,dx<\infty \) を満たす \( g \) が存在して
+\( \left|\frac{\partial f}{\partial t}(x,t)\right|\le g(x) \) とする.
+このとき 
+
+\begin{equation*}
+  \varphi'(t)=\int_a^{\infty}\frac{\partial f}{\partial t}(x,t)\,dx \quad (c<t<d) .
+\end{equation*}
+
