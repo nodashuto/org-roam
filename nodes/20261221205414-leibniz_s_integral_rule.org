@@ -11,10 +11,6 @@
 
 [[id:fc5cd072-cd63-4637-a21d-4f8f98223c8a][Uniform Continuity]]
 
-#+TITLE: Leibniz's Rule for Differentiating under the Integral Sign
-#+AUTHOR: Claude
-#+OPTIONS: toc:nil num:t
-#+FILETAGS: :math:analysis:calculus:
 
 * Setup
 
@@ -44,7 +40,9 @@ Fix \( t \in (c,d) \). For \( h \neq 0 \) with \( t + h \in J \), linearity of t
 
 ** Step 1: Rewrite the integrand
 
-For each fixed \( x \in [a,b] \), the map \( z \mapsto f(x,z) \) is continuously differentiable on \( J \). By the Fundamental Theorem of Calculus (valid for either sign of \( h \), with oriented integrals),
+For each fixed \( x \in [a,b] \), the map \( z \mapsto f(x,z) \) is continuously differentiable on \( J \).
+
+By the Fundamental Theorem of Calculus (valid for either sign of \( h \), with oriented integrals),
 \begin{equation*}
 f(x,t+h) - f(x,t) = \int_t^{t+h} \frac{\partial f}{\partial t}(x,z)\,dz.
 \end{equation*}
@@ -52,6 +50,9 @@ Hence
 \begin{equation*}
 \frac{\varphi(t+h) - \varphi(t)}{h} = \frac{1}{h} \int_a^b \int_t^{t+h} \frac{\partial f}{\partial t}(x,z)\,dz\,dx.
 \end{equation*}
+
+
+
 
 ** Step 2: Write the candidate limit in the same form
 
@@ -102,3 +103,135 @@ As \( t \in (c,d) \) was arbitrary, this proves the theorem. \qquad \( \blacksqu
 * Remark
 
 The same argument, applied with \( h \) restricted to one side, shows that \( \varphi \) has one-sided derivatives at the endpoints \( t = c \) and \( t = d \), given by the same formula.
+
+* Example 
+Evaluate
+\begin{equation*}
+I = \int_0^1 \frac{x-1}{\log x}\, dx.
+\end{equation*}
+
+Consider the parameter-dependent integral
+\begin{equation*}
+I(t) = \int_0^1 \frac{x^t-1}{\log x}\, dx.
+\end{equation*}
+
+By applying Leibniz's rule, we have
+\begin{equation*}
+I^\prime(t)
+= \int_0^1 \frac{\partial}{\partial t} \left( \frac{x^t-1}{\log x} \right) dx
+= \int_0^1 x^t \, dx
+= \frac{1}{t+1}.
+\end{equation*}
+
+Integrating with respect to \( t \),
+\begin{equation*}
+I(t) = \log(t+1) + C.
+\end{equation*}
+
+Since \( I(0) = 0 \), we have \( C = 0 \), so
+\begin{equation*}
+I(t) = \log(t+1).
+\end{equation*}
+
+Setting \( t = 1 \),
+\begin{equation*}
+\int_0^1 \frac{x-1}{\log x}\, dx = \log 2.
+\end{equation*}
+
+
+* Remark (Justification)
+
+Theorem 1 requires the integrand and its \( t \)-derivative to be continuous on a closed rectangle, with the integration limits finite. We check this on \( R = [0,1] \times [c,d] \), where \( 0 < c < d \) are arbitrary.
+
+*Extension of the integrand.* For \( 0 < x < 1 \), the integrand can be written as
+\begin{equation*}
+f(x,t) = \frac{x^t-1}{\log x} = \int_0^t x^s \, ds.
+\end{equation*}
+Define \( f(0,t) = 0 \) and \( f(1,t) = t \). This changes the integrand only at the two points \( x = 0, 1 \), so the value of \( I(t) \) is unchanged.
+
+*Continuity of \( f \) on \( R \).*
+- Near \( x = 1 \): the function \( (x,s) \mapsto x^s \) is continuous on \( [\tfrac12, 1] \times [0,d] \), so \( f(x,t) = \int_0^t x^s \, ds \) is continuous there, with \( f(1,t) = t \).
+- On \( 0 < x \leq 1 \): the same formula shows that \( f \) is continuous.
+- Near \( x = 0 \): for \( t \geq c > 0 \) we have \( 0 \leq x^t \leq 1 \), hence
+\begin{equation*}
+0 \leq f(x,t) = \frac{1 - x^t}{-\log x} \leq \frac{1}{-\log x} \to 0 \quad (x \to 0^+),
+\end{equation*}
+uniformly in \( t \). Thus \( f \) is continuous at points \( (0,t) \) with value \( 0 \).
+
+*Continuity of \( \partial f / \partial t \) on \( R \).* We have \( \frac{\partial f}{\partial t}(x,t) = x^t \), which is continuous on \( [0,1] \times [c,d] \) with the convention \( 0^t = 0 \) for \( t \geq c > 0 \). The restriction \( c > 0 \) is essential: at \( (x,t) = (0,0) \) the function \( x^t \) is not continuous, because \( x^0 = 1 \) while \( 0^t = 0 \) for \( t > 0 \). This is why the formula for \( I'(t) \) is claimed only for \( t > 0 \).
+
+*Conclusion of the differentiation step.* By Theorem 1, \( I'(t) = \int_0^1 x^t \, dx = \frac{1}{t+1} \) for all \( t \in (c,d) \). Since \( 0 < c < d \) are arbitrary, this holds for all \( t > 0 \), so \( I(t) = \log(t+1) + C \) on \( (0, \infty) \).
+
+*Determining the constant.* The value \( I(0) = 0 \) cannot be used directly, since Theorem 1 was not applied at \( t = 0 \). Instead, for \( 0 < x < 1 \) and \( t > 0 \) we have \( 0 \leq x^s \leq 1 \), so
+\begin{equation*}
+0 \leq f(x,t) = \int_0^t x^s \, ds \leq t.
+\end{equation*}
+Therefore \( 0 \leq I(t) \leq t \), and so \( I(t) \to 0 \) as \( t \to 0^+ \). Since \( \log(t+1) + C \to C \) as \( t \to 0^+ \), we conclude \( C = 0 \).
+
+
+* Problem
+
+Find
+\begin{equation*}
+I(t) = \int_0^{\pi/2} f(x,t)\,dx,
+\end{equation*}
+where
+\begin{equation*}
+f(x,t) =
+\begin{cases}
+\dfrac{\sin tx}{x}, & x \neq 0, \\[2mm]
+t, & x = 0.
+\end{cases}
+\end{equation*}
+
+
+
+* Solution
+
+** Step 1: Apply Leibniz's rule
+
+The function \( f \) is continuous on \( [0, \tfrac{\pi}{2}] \times [c,d] \) for any \( c < d \). Its partial derivative is
+\begin{equation*}
+\frac{\partial f}{\partial t}(x,t) = \cos(xt),
+\end{equation*}
+which is also continuous there (at \( x = 0 \) it equals \( 1 \), consistent with \( \frac{\partial}{\partial t}\, t = 1 \)). Hence Theorem 1 (Leibniz's Rule) applies, and
+\begin{equation*}
+I'(t) = \int_0^{\pi/2} \cos(xt)\,dx =
+\begin{cases}
+\dfrac{\sin(\pi t/2)}{t}, & t \neq 0, \\[2mm]
+\dfrac{\pi}{2}, & t = 0.
+\end{cases}
+\end{equation*}
+
+** Step 2: Integrate in \( t \)
+
+Since \( f(x,0) = 0 \) for all \( x \), we have \( I(0) = 0 \). Therefore
+\begin{equation*}
+I(t) = \int_0^t \frac{\sin(\pi s/2)}{s}\,ds.
+\end{equation*}
+
+** Step 3: Change of variables
+
+Substituting \( u = \pi s/2 \),
+\begin{equation*}
+I(t) = \int_0^{\pi t/2} \frac{\sin u}{u}\,du = \operatorname{Si}\!\left( \frac{\pi t}{2} \right),
+\end{equation*}
+where \( \operatorname{Si} \) denotes the sine integral.
+
+* Direct Check
+
+For \( t \neq 0 \), substituting \( u = xt \) directly in the original integral gives
+\begin{equation*}
+\int_0^{\pi/2} \frac{\sin(xt)}{x}\,dx = \int_0^{\pi t/2} \frac{\sin u}{u}\,du,
+\end{equation*}
+in agreement with the result above.
+
+* Result
+
+\begin{equation*}
+\int_0^{\pi/2} f(x,t)\,dx = \operatorname{Si}\!\left( \frac{\pi t}{2} \right) = \int_0^{\pi t/2} \frac{\sin u}{u}\,du.
+\end{equation*}
+
+Special values:
+- \( t = 0 \): \( I(0) = 0 \).
+- \( t \to \infty \): \( I(t) \to \dfrac{\pi}{2} \).

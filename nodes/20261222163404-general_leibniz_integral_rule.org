@@ -1,0 +1,88 @@
+:PROPERTIES:
+:ID:       a56cbb8b-6c61-4db7-a6a8-f58aa28aa63a
+:END:
+#+title: General Leibniz Integral Rule
+#+AUTHOR: GPT-6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:calculus:integration:
+
+[[id:b647bc31-8000-4359-beeb-520fe54f6a69][Leibniz's Integral Rule]]
+
+* Assumptions
+
+Suppose that \( f \) and \( \frac{\partial f(x,t)}{\partial t} \) are continuous on
+\begin{equation*}
+R = I \times J = \{(x,t) \mid x_0 \leq x \leq x_1,\ c \leq t \leq d\} ,
+\end{equation*}
+and that \( \alpha(t) \) and \( \beta(t) \) both have continuous first derivatives on \( J \), with their ranges contained in \( I \).
+
+* Statement of the Rule
+
+If \( \phi \colon J \to \mathbb{R} \) is defined by
+\begin{equation*}
+\phi(t) = \int_{\alpha(t)}^{\beta(t)} f(x,t)\,dx,
+\end{equation*}
+then \( \phi \) is differentiable on \( J \), and
+\begin{equation*}
+\frac{d}{dt}\int_{\alpha(t)}^{\beta(t)} f(x,t)\,dx
+=
+f\bigl(\beta(t),t\bigr)\frac{d\beta}{dt}
+-
+f\bigl(\alpha(t),t\bigr)\frac{d\alpha}{dt}
++
+\int_{\alpha(t)}^{\beta(t)}
+\frac{\partial f(x,t)}{\partial t}\,dx.
+\end{equation*}
+
+
+
+* Proof
+** Setup
+
+Define \( F \colon J \times I \times I \to \mathbb{R} \) by
+\begin{equation*}
+F(t,y,z) = \int_y^z f(x,t)\,dx.
+\end{equation*}
+Then
+\begin{equation*}
+\phi(t) = F\bigl(t,\alpha(t),\beta(t)\bigr).
+\end{equation*}
+At endpoints of \( I \) and \( J \), derivatives are understood as one-sided.
+
+** Partial Derivatives with Respect to the Limits
+
+Since \( x \mapsto f(x,t) \) is continuous, the fundamental theorem of calculus gives
+\begin{equation*}
+\frac{\partial F}{\partial y} = -f(y,t), \qquad
+\frac{\partial F}{\partial z} = f(z,t).
+\end{equation*}
+
+** Partial Derivative with Respect to t
+
+Fix \( y, z \in I \) and take \( h \neq 0 \) with \( t+h \in J \). By the mean value theorem, for each \( x \) there is \( \theta_x \in (0,1) \) such that
+\begin{equation*}
+\frac{F(t+h,y,z) - F(t,y,z)}{h}
+= \int_y^z \frac{\partial f}{\partial t}(x, t+\theta_x h)\,dx.
+\end{equation*}
+The integrand on the right equals the difference quotient of \( f \), so it is integrable. Since \( \frac{\partial f}{\partial t} \) is continuous on the compact set \( R \), it is uniformly continuous there. Hence the integrand converges to \( \frac{\partial f}{\partial t}(x,t) \) uniformly in \( x \) as \( h \to 0 \), and
+\begin{equation*}
+\frac{\partial F}{\partial t}(t,y,z) = \int_y^z \frac{\partial f}{\partial t}(x,t)\,dx.
+\end{equation*}
+
+** Conclusion
+
+The partial derivatives with respect to \( y \) and \( z \) are continuous because \( f \) is continuous. The partial derivative with respect to \( t \) is continuous in \( (t,y,z) \) because \( \frac{\partial f}{\partial t} \) is uniformly continuous and bounded on \( R \). Therefore \( F \) is of class \( C^1 \), and the chain rule gives
+\begin{equation*}
+\phi'(t)
+= \frac{\partial F}{\partial t}
+\frac{\partial F}{\partial y}\,\alpha'(t)
+\frac{\partial F}{\partial z}\,\beta'(t),
+\end{equation*}
+where the partial derivatives are evaluated at \( \bigl(t,\alpha(t),\beta(t)\bigr) \). Substituting them yields
+\begin{equation*}
+\phi'(t)
+= f\bigl(\beta(t),t\bigr)\,\beta'(t)
+- f\bigl(\alpha(t),t\bigr)\,\alpha'(t)
+\int_{\alpha(t)}^{\beta(t)} \frac{\partial f}{\partial t}(x,t)\,dx.
+\end{equation*}
+This completes the proof.
