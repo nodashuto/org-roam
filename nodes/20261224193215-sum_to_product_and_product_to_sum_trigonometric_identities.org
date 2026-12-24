@@ -1,0 +1,46 @@
+:PROPERTIES:
+:ID:       2048be09-d858-4ca2-ab47-1a478a957e8d
+:END:
+#+title: Sum-to-Product and Product-to-Sum Trigonometric Identities
+#+AUTHOR: Gemini
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:trigonometry:identities:
+
+original: 安田亨
+
+* Overview
+There are trigonometric identities known as the sum-to-product (and difference-to-product) formulas and the product-to-sum formulas. Many people memorize them with mnemonics.
+
+* Difference-to-Product Formula
+For a difference-to-product identity, form the average and half-difference of the angles and expand:
+\begin{equation*}
+\sin A - \sin B
+=
+\sin \bigl( \frac{A+B}{2} + \frac{A-B}{2} \bigr)
+-
+\sin \bigl( \frac{A+B}{2} - \frac{A-B}{2} \bigr)
+\end{equation*}
+Omitting the arguments for shorthand,
+the left sine expands to "sine-cosine plus cosine-sine,"
+and the right expands to "sine-cosine minus cosine-sine."
+Subtracting cancels the sine-cosine terms and leaves two cosine-sine terms:
+\begin{equation*}
+\sin A - \sin B
+=
+2 \cos \frac{A+B}{2} \sin \frac{A-B}{2}
+\end{equation*}
+
+* Product-to-Sum Formula
+For a product-to-sum identity such as \( \sin A \sin B \),
+since it appears in the addition formula for cosine, start with a rough placeholder:
+\begin{equation*}
+\sin A \sin B = \cos (A+B) \quad \cos (A-B)
+\end{equation*}
+Group it as a placeholder noting the terms:
+\begin{equation*}
+\sin A \sin B = \{ {\underbrace{\cos (A+B)}_{cc} \quad \underbrace{\cos (A-B)}_{ss} \}
+\end{equation*}
+Insert a minus sign so that the \( cc \) terms cancel and the \( ss \) terms remain, and attach \( -\frac{1}{2} \) in front:
+\begin{equation*}
+\sin A \sin B = -\frac{1}{2} \{ \cos (A+B) - \cos (A-B) \}
+\end{equation*}
