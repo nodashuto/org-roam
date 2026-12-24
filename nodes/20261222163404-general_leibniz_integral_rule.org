@@ -88,7 +88,7 @@ where the partial derivatives are evaluated at \( \bigl(t,\alpha(t),\beta(t)\big
 This completes the proof.
 
 
-* general
+* Leibniz rule for improper Riemann integrals.
 
  ライプニッツの積分法則 (広義積分)
 関数 \( f \), \( \frac{\partial f}{\partial t} \) は \( [a,\infty)\times[c,d] \) 上連続とする.
