@@ -1,0 +1,157 @@
+:PROPERTIES:
+:ID:       1addbab2-902e-4ec8-82f9-06309ea50628
+:END:
+#+TITLE: Vim Cheat Sheet
+#+AUTHOR: Muse
+#+OPTIONS: toc:2 num:nil
+
+
+* Modes
+
+| Key       | Action                              |
+|-----------+-------------------------------------|
+| i         | Insert before cursor                |
+| a         | Insert after cursor                 |
+| I         | Insert at start of line             |
+| A         | Insert at end of line               |
+| o         | Open new line below and insert      |
+| O         | Open new line above and insert      |
+| Esc       | Back to normal mode                 |
+| Ctrl+[    | Same as Esc                         |
+| v         | Visual mode (select characters)     |
+| V         | Visual line mode (select lines)     |
+| Ctrl+v    | Visual block mode (select rectangle)|
+| :         | Command-line mode                   |
+
+* Exit and Save
+
+| Command | Action                              |
+|---------+-------------------------------------|
+| :w      | Save (write)                        |
+| :q      | Quit                                |
+| :wq     | Save and quit                       |
+| :q!     | Quit without saving                 |
+| ZZ      | Save and quit (normal mode)         |
+| ZQ      | Quit without saving (normal mode)   |
+| :w file | Save as =file=                      |
+
+* Movement
+
+| Key       | Action                              |
+|-----------+-------------------------------------|
+| h j k l   | Left, down, up, right               |
+| w / b     | Next / previous word                |
+| e         | End of word                         |
+| 0 / $     | Start / end of line                 |
+| ^         | First non-blank character of line   |
+| gg / G    | Top / bottom of file                |
+| 42G       | Go to line 42                       |
+| :42       | Go to line 42                       |
+| Ctrl+d    | Half page down                      |
+| Ctrl+u    | Half page up                        |
+| Ctrl+f    | Page down                           |
+| Ctrl+b    | Page up                             |
+| %         | Jump to matching bracket            |
+| f<char>   | Jump to next <char> on line         |
+| ; / ,     | Repeat / reverse last f jump        |
+
+* Delete, Change, Copy, Paste
+
+| Key       | Action                              |
+|-----------+-------------------------------------|
+| x         | Delete character under cursor       |
+| dd        | Delete line                         |
+| D         | Delete to end of line               |
+| dw        | Delete word                         |
+| d$        | Delete to end of line               |
+| :%d       | Delete ALL lines in file            |
+| ggVGd     | Delete all (select all, then delete)|
+| cc        | Change line (delete + insert)       |
+| cw        | Change word                         |
+| C         | Change to end of line               |
+| yy        | Yank (copy) line                    |
+| yw        | Yank word                           |
+| p         | Paste after cursor                  |
+| P         | Paste before cursor                 |
+| "+y       | Copy to system clipboard            |
+| "+p       | Paste from system clipboard         |
+| u         | Undo                                |
+| Ctrl+r    | Redo                                |
+| .         | Repeat last change                  |
+
+* Visual Mode
+
+| Key       | Action                              |
+|-----------+-------------------------------------|
+| v         | Start selecting, move with hjkl     |
+| d         | Delete selection                    |
+| y         | Yank selection                      |
+| c         | Change selection                    |
+| > / <     | Indent / unindent selection         |
+| ggVG      | Select whole file                   |
+
+* Search and Replace
+
+| Command              | Action                           |
+|----------------------+----------------------------------|
+| /text                | Search forward for =text=        |
+| ?text                | Search backward                  |
+| n / N                | Next / previous match            |
+| *                    | Search word under cursor         |
+| :noh                 | Clear search highlight           |
+| :s/old/new/          | Replace first on line            |
+| :s/old/new/g         | Replace all on line              |
+| :%s/old/new/g        | Replace all in file              |
+| :%s/old/new/gc       | Replace all, confirm each        |
+
+* Files, Buffers, Windows, Tabs
+
+| Command        | Action                              |
+|----------------+-------------------------------------|
+| :e file        | Open =file=                         |
+| :ls            | List open buffers                   |
+| :bn / :bp      | Next / previous buffer              |
+| :bd            | Close buffer                        |
+| :sp file       | Split horizontally, open =file=     |
+| :vsp file      | Split vertically, open =file=       |
+| Ctrl+w h/j/k/l | Move between splits                 |
+| Ctrl+w q       | Close split                         |
+| :tabnew file   | Open =file= in new tab              |
+| gt / gT        | Next / previous tab                 |
+
+* Marks and Macros
+
+| Key       | Action                              |
+|-----------+-------------------------------------|
+| ma        | Set mark =a= at cursor              |
+| 'a        | Jump to mark =a= line               |
+| `a        | Jump to mark =a= exact position     |
+| qa        | Record macro into register =a=       |
+| q         | Stop recording                      |
+| @a        | Play macro =a=                      |
+| @@        | Replay last macro                   |
+
+* Useful Settings (~/.vimrc)
+
+#+begin_src vim
+set number              " line numbers
+set relativenumber      " relative line numbers
+set clipboard=unnamedplus  " use system clipboard for y/p
+set expandtab           " spaces instead of tabs
+set tabstop=4
+set shiftwidth=4
+set ignorecase          " case-insensitive search
+set smartcase           " ...unless search has capitals
+set hlsearch            " highlight search matches
+set incsearch           " search as you type
+syntax on
+#+end_src
+
+* Golden Rules
+
+- Esc first, then command. Most "Vim is broken" moments are wrong mode.
+- Operators + motions: =d= (delete), =c= (change), =y= (yank) combine
+  with =w=, =$, =G=, etc. Example: =dG= deletes to end of file.
+- Counts multiply: =5dd= deletes 5 lines, =3yy= yanks 3 lines.
+- =u= undoes almost anything. When lost, Esc + =u=.
+- Run =vimtutor= in a terminal for a 30-minute interactive lesson.

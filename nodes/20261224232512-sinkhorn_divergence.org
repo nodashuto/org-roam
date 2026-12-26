@@ -1,0 +1,41 @@
+:PROPERTIES:
+:ID:       8c69efe7-f340-4956-aa3e-4b9365c2bbbc
+:END:
+#+title: Sinkhorn divergence
+#+author: 
+#+filetags: :math:divergence:
+#+options: toc:nil \n:t
+
+
+\( OT_\varepsilon \) は距離の公理やダイバージェンスの公理を満たしません.
+
+
+定義3.19 シンクホーン ダイバージェンス
+
+\begin{equation*}
+SD_\varepsilon (\mathbf{a}, \mathbf{b}, \mathbf{C})
+=
+OT_\varepsilon (\mathbf{a}, \mathbf{b}, \mathbf{C})
+-
+\frac{1}{2} OT_\varepsilon (\mathbf{a}, \mathbf{a}, \mathbf{C})
+- \frac{1}{2} OT_\varepsilon (\mathbf{b}, \mathbf{b}, \mathbf{C})
+\end{equation*}
+
+これは各項はエントロピー正則化つきの最適輸送コストなので,
+シンクホーンアルゴリズムを３回実行することで求めることができます.
+また, 各項での距離行列は共通しているので, 3.3.3 節で紹介した並列化により計算できます.
+
+シンクホーンダイバージェンスはダイバージェンスの公理を満たすことが示せます.
+まずはダイバージェンスとその基本的な話題について紹介します. 
+
+定義 3.20 ダイバージェンス
+
+関数\( f\colon \mathcal{X} \times \mathcal{X} \to \mathbb{R} \)は,
+- \( \forall x, y \in \mathcal{X} \), \( f(x,y) \geq 0 \)
+- \( x=y \Leftrightarrow f(x,y)=0 \)
+を満たすときダイバージェンスという. 
+
+
+
+- 佐藤竜馬, 最適輸送の理論とアルゴリズム (機械学習プロフェッショナルシリーズ), 講談社, 2023
+
