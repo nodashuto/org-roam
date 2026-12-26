@@ -1,0 +1,46 @@
+:PROPERTIES:
+:ID:       3422e0a6-8216-4e2a-b7ed-58d1f14a8c85
+:END:
+#+title: Why Ridge Regression Is Stable
+#+AUTHOR: Claude Sonnet 5.6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:statistics:linear_algebra:machine_learning:
+
+* Motivation
+
+The reason is said to be that the following part of the ridge estimator, where \( \alpha > 0 \), is always invertible:
+
+\begin{equation*}
+X^T X + \alpha I
+\end{equation*}
+
+Looking at it now, its form makes it obvious that it has an inverse.
+
+Quote:
+
+#+BEGIN_QUOTE
+The parameter \( \mathbf{w} \) for which this becomes the \( \mathbf{0} \) vector is ultimately
+
+\begin{equation*}
+\mathbf{w} = (X^T X + \alpha I)^{-1} X^T \mathbf{y}
+\end{equation*}
+#+END_QUOTE
+
+* Positive Definiteness and Invertibility
+
+Take an arbitrary nonzero vector \( \mathbf{w} \), and sandwich \( X^T X + \alpha I \) between \( \mathbf{w}^T \) and \( \mathbf{w} \):
+
+\begin{equation*}
+\mathbf{w}^T (X^T X + \alpha I) \mathbf{w} = \|X\mathbf{w}\|^2 + \alpha \|\mathbf{w}\|^2
+\end{equation*}
+
+Since \( \|X\mathbf{w}\|^2 \geq 0 \), \( \|\mathbf{w}\|^2 > 0 \), and \( \alpha > 0 \), we have
+
+\begin{equation*}
+\mathbf{w}^T (X^T X + \alpha I) \mathbf{w} > 0
+\end{equation*}
+
+Therefore, the symmetric matrix \( X^T X + \alpha I \) is positive definite.
+
+
+By considering the characteristic polynomial, it follows that a positive definite matrix is always invertible.
