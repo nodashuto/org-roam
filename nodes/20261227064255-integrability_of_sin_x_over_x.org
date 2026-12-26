@@ -1,0 +1,62 @@
+:PROPERTIES:
+:ID:       3906f812-4e6e-44a7-9126-6dab5768d535
+:END:
+#+title: Integrability of sin x over x
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :analysis:lebesgue_integral:improper_riemann_integral:dirichlet_integral:
+
+* Problem
+
+Let \( f(x) = \sin x / x \) on \( (0,\infty) \). Is \( f \)
+1. Lebesgue integrable?
+2. improperly Riemann integrable?
+
+The answer is that \( f \) is *not* Lebesgue integrable, but its improper Riemann integral *converges*. The same holds on \( \mathbb{R} \), since \( f \) is even (set \( f(0) = 1 \)).
+
+* Lebesgue Integrability
+
+Lebesgue integrability means \( \int_0^\infty |f(x)|\,dx < \infty \). On each interval \( [(k-1)\pi, k\pi] \), \( k \ge 1 \), we have \( 1/x \ge 1/(k\pi) \). Hence
+
+\begin{equation*}
+\int_{(k-1)\pi}^{k\pi} \frac{|\sin x|}{x}\,dx
+\ge \frac{1}{k\pi} \int_{(k-1)\pi}^{k\pi} |\sin x|\,dx
+= \frac{2}{k\pi}.
+\end{equation*}
+
+Summing over \( k \) gives
+
+\begin{equation*}
+\int_0^\infty \frac{|\sin x|}{x}\,dx
+\ge \frac{2}{\pi} \sum_{k=1}^\infty \frac{1}{k}
+= \infty.
+\end{equation*}
+
+Therefore, \( f \) is *not Lebesgue integrable*.
+
+* Improper Riemann Integrability
+
+Since \( \sin x / x \to 1 \) as \( x \to 0 \), there is no difficulty near the origin. For the behavior at infinity, integration by parts yields
+
+\begin{equation*}
+\int_1^R \frac{\sin x}{x}\,dx
+= \left[ -\frac{\cos x}{x} \right]_1^R
+- \int_1^R \frac{\cos x}{x^2}\,dx.
+\end{equation*}
+
+As \( R \to \infty \), we have \( \cos R / R \to 0 \). Moreover, \( |\cos x / x^2| \le 1/x^2 \), so the integral on the right converges absolutely. Therefore, the *improper Riemann integral converges*. Its value is given by the Dirichlet integral:
+
+\begin{equation*}
+\int_0^\infty \frac{\sin x}{x}\,dx = \frac{\pi}{2},
+\qquad
+\int_{-\infty}^{\infty} \frac{\sin x}{x}\,dx = \pi.
+\end{equation*}
+
+* Remarks
+
+The improper Riemann integral converges because the positive and negative parts cancel (conditional convergence). Lebesgue integrability requires absolute integrability, so this cancellation cannot be used.
+
+On a bounded interval \( [0,R] \), \( f \) is both Riemann integrable and Lebesgue integrable, and the two integrals coincide.
+
+
+

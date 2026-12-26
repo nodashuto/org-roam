@@ -1,0 +1,64 @@
+:PROPERTIES:
+:ID:       0b76258a-5d2e-449c-9db5-4f93a67f3d33
+:END:
+#+TITLE: Reynolds Transport Theorem
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :fluid_mechanics:continuum_mechanics:transport_theorem:
+
+* Overview
+The Reynolds transport theorem (RTT) gives the time rate of change of a quantity integrated over a region that moves and deforms. It links the /system/ (Lagrangian) viewpoint, which follows a fixed set of fluid particles, to the /control volume/ (Eulerian) viewpoint, which observes a chosen region of space. It is the multidimensional generalization of the Leibniz integral rule.
+
+* General Statement
+Let \( \Omega(t) \) be a region with boundary \( \partial\Omega(t) \), outward unit normal \( \mathbf{n} \), and boundary velocity \( \mathbf{v}_b \). For a sufficiently smooth field \( f(\mathbf{x},t) \),
+\begin{equation*}
+\frac{d}{dt}\int_{\Omega(t)} f \, dV = \int_{\Omega(t)} \frac{\partial f}{\partial t} \, dV + \oint_{\partial\Omega(t)} f \, (\mathbf{v}_b \cdot \mathbf{n}) \, dA
+\end{equation*}
+The first term on the right accounts for changes of \( f \) inside the region. The second accounts for the region sweeping across space as its boundary moves.
+
+* Material Volume Form
+If \( \Omega(t) \) always contains the same fluid particles, then \( \mathbf{v}_b = \mathbf{u} \), the fluid velocity. Applying the divergence theorem gives
+\begin{equation*}
+\frac{d}{dt}\int_{\Omega(t)} f \, dV = \int_{\Omega(t)} \left[ \frac{\partial f}{\partial t} + \nabla \cdot (f\mathbf{u}) \right] dV
+\end{equation*}
+
+* Control Volume Form
+Let \( B \) be an extensive property of a system and \( \beta = dB/dm \) the corresponding amount per unit mass. For a control volume (CV) with control surface (CS),
+\begin{equation*}
+\frac{dB_{\text{sys}}}{dt} = \frac{d}{dt}\int_{\text{CV}} \rho\beta \, dV + \oint_{\text{CS}} \rho\beta \, (\mathbf{u}_r \cdot \mathbf{n}) \, dA
+\end{equation*}
+where \( \mathbf{u}_r = \mathbf{u} - \mathbf{v}_b \) is the fluid velocity relative to the control surface. This holds at the instant when the system occupies the control volume.
+
+In words: the rate of change for the system equals the rate of accumulation in the CV plus the net outflow of the property through the CS.
+
+* Application to Conservation Laws
+** Mass
+Set \( \beta = 1 \). Since a system's mass is constant,
+\begin{equation*}
+0 = \frac{d}{dt}\int_{\text{CV}} \rho \, dV + \oint_{\text{CS}} \rho \, (\mathbf{u}_r \cdot \mathbf{n}) \, dA
+\end{equation*}
+For an arbitrary material volume with smooth fields, this yields the continuity equation
+\begin{equation*}
+\frac{\partial \rho}{\partial t} + \nabla \cdot (\rho\mathbf{u}) = 0
+\end{equation*}
+
+** Momentum
+Set \( \beta = \mathbf{u} \), with \( \mathbf{u} \) measured in an inertial frame. Newton's second law gives
+\begin{equation*}
+\sum \mathbf{F} = \frac{d}{dt}\int_{\text{CV}} \rho\mathbf{u} \, dV + \oint_{\text{CS}} \rho\mathbf{u} \, (\mathbf{u}_r \cdot \mathbf{n}) \, dA
+\end{equation*}
+
+** Energy
+Set \( \beta = e \), the total energy per unit mass, and combine with the first law of thermodynamics.
+
+* One-Dimensional Special Case
+In one dimension the theorem reduces to the Leibniz integral rule:
+\begin{equation*}
+\frac{d}{dt}\int_{a(t)}^{b(t)} f(x,t) \, dx = \int_{a(t)}^{b(t)} \frac{\partial f}{\partial t} \, dx + f(b(t),t)\,\frac{db}{dt} - f(a(t),t)\,\frac{da}{dt}
+\end{equation*}
+
+* Links
+
+- [[https://ja.wikipedia.org/wiki/%E3%83%AC%E3%82%A4%E3%83%8E%E3%83%AB%E3%82%BA%E3%81%AE%E8%BC%B8%E9%80%81%E5%AE%9A%E7%90%86][レイノルズの輸送定理]]
+
+- [[id:b647bc31-8000-4359-beeb-520fe54f6a69][Leibniz's Integral Rule]]

@@ -1,0 +1,55 @@
+:PROPERTIES:
+:ID:       71db5fe9-0fac-453b-a488-243d1c6013fc
+:END:
+#+TITLE: Weyl's Equidistribution Theorem
+#+AUTHOR: Claude Sonnet 5.6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:number_theory:analysis:fourier_analysis:
+
+* Statement
+
+Let \( \{x\} = x - \lfloor x \rfloor \) denote the fractional part of \( x \). If \( \alpha \) is irrational, then the sequence \( \{\alpha\}, \{2\alpha\}, \{3\alpha\}, \dots \) is equidistributed in \( [0,1) \). That is, for every interval \( [a,b) \subset [0,1) \),
+
+\begin{equation*}
+\lim_{N \to \infty} \frac{\#\{ 1 \leq n \leq N : \{n\alpha\} \in [a,b) \}}{N} = b - a
+\end{equation*}
+
+In words, the proportion of points falling in an interval tends to the length of that interval.
+
+* Weyl's Criterion
+
+A real sequence \( (x_n) \) is equidistributed modulo 1 if and only if, for every nonzero integer \( k \),
+
+\begin{equation*}
+\lim_{N \to \infty} \frac{1}{N} \sum_{n=1}^{N} e^{2\pi i k x_n} = 0
+\end{equation*}
+
+An equivalent condition is that for every continuous function \( f \) of period 1,
+
+\begin{equation*}
+\lim_{N \to \infty} \frac{1}{N} \sum_{n=1}^{N} f(x_n) = \int_0^1 f(x) \, dx
+\end{equation*}
+
+* Proof for \( x_n = n\alpha \)
+
+Since \( \alpha \) is irrational and \( k \neq 0 \), we have \( e^{2\pi i k \alpha} \neq 1 \). Summing the geometric series gives
+
+\begin{equation*}
+\left| \frac{1}{N} \sum_{n=1}^{N} e^{2\pi i k n \alpha} \right| \leq \frac{2}{N \, |1 - e^{2\pi i k \alpha}|} \to 0 \quad (N \to \infty)
+\end{equation*}
+
+The theorem then follows from Weyl's criterion.
+
+* Remarks
+
+- Irrationality is necessary. If \( \alpha = p/q \) is rational, \( \{n\alpha\} \) takes only finitely many values.
+- Equidistribution is stronger than density, since it also specifies how often the points visit each interval.
+- Weyl (1916) extended the result to polynomials. If \( P \) is a real polynomial with at least one irrational non-constant coefficient, then \( \{P(n)\} \) is equidistributed. An example is \( \{n^2 \sqrt{2}\} \).
+- From the viewpoint of ergodic theory, the linear case reflects the unique ergodicity of the irrational rotation \( x \mapsto x + \alpha \pmod 1 \).
+
+
+
+
+
+
+
