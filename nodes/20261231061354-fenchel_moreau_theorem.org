@@ -1,0 +1,20 @@
+:PROPERTIES:
+:ID:       e4dcf8ee-5a40-410a-948a-8a3628c2e319
+:END:
+#+TITLE: Fenchel-Moreau Theorem
+#+AUTHOR: Gemini
+#+OPTIONS: toc:nil num:t \n:t
+#+FILETAGS: :math:convex-analysis:optimization:
+
+
+
+- [[id:06860439-d8b5-4479-b0dd-94b378ceb91a][Legendre Transform]]
+It is well known that the biconjugate (convex conjugate of the convex conjugate) returns to the original function under mild assumptions.
+
+* Theorem (Fenchel-Moreau theorem):
+
+ If \( \phi : \mathbb{R} \to [-\infty, \infty] \) is a lower semicontinuous convex function (assuming it is proper, or more generally with the standard conventions of convex analysis), then
+
+\begin{equation*}
+  \phi^{**}(x) = \phi(x)
+\end{equation*}

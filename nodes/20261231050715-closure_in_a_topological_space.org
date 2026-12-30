@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID:       a53df3f8-c1ba-4cf5-8fc4-e6475190033f
+:END:
+#+TITLE: Closure of a Subset in a Topological Space
+#+AUTHOR: Gemini
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+* Definition of Closure
+For a subset \( A \) of a topological space \( X \), the closure of \( A \), denoted by \( \overline{A} \),
+is a closed set satisfying \( A \subset \overline{A} \) such that for any other closed set \( F \) with \( A \subset F \), one has \( \overline{A} \subset F \).
+In other words, \( \overline{A} \) is the smallest closed set containing \( A \).

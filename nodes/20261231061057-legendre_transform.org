@@ -1,0 +1,16 @@
+:PROPERTIES:
+:ID:       06860439-d8b5-4479-b0dd-94b378ceb91a
+:END:
+#+title: Legendre Transform
+#+AUTHOR: Gemini
+#+OPTIONS: toc:nil num:t \n:t
+#+FILETAGS: :math:convex-analysis:optimization:
+
+* Definition of Convex Conjugate
+For a convex function \( \phi : \mathbb{R} \to [-\infty, \infty] \), its convex conjugate \( \phi^* : \mathbb{R} \to [-\infty, \infty] \) is defined by
+
+\begin{equation*}
+  \phi^*(y) = \sup_{x \in \mathbb{R}} (xy - \phi(x))
+\end{equation*}
+
+\( \phi^* \) is also called the Legendre transform (or Legendre-Fenchel transform) of \( \phi \).

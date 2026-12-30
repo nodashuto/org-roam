@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID:       525425d9-f3db-41d0-b69a-6712f17be9be
+:END:
+#+TITLE: Open Kernel (Interior) of a Subset in a Topological Space
+#+AUTHOR: Gemini
+#+options: toc:nil \n:t num:t
+#+FILETAGS: :math:topology:
+
+* Definition of Open Kernel
+For a subset \( A \) of a topological space \( X \), the open kernel (interior) of \( A \), denoted by \( A^\circ \), is an open set satisfying \( A^\circ \subset A \) such that for any other open set \( U \) with \( U \subset A \), one has \( U \subset A^\circ \). In other words, \( A^\circ \) is the largest open set contained in \( A \).
