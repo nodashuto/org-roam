@@ -1,0 +1,19 @@
+:PROPERTIES:
+:ID:       4455843f-1876-4519-95d7-1eb6aabb0f89
+:END:
+#+TITLE: Indiscrete and Discrete Topologies
+#+AUTHOR: Claude Sonnet 5.6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+* Indiscrete and Discrete Topologies
+
+For a general set \( X \), the collection \( \mathcal{O} = \{ \emptyset, X \} \) is called the indiscrete topology or the trivial topology.
+
+In contrast, the topology \( \mathcal{O} = 2^X \), in which every subset of \( X \) is an open set, is called the discrete topology.
+
+* Comparison of Topologies
+
+Suppose that \( X \) is equipped with two topologies, \( \mathcal{O} \) and \( \widetilde{\mathcal{O}} \). If \( \mathcal{O} \subset \widetilde{\mathcal{O}} \), then \( \widetilde{\mathcal{O}} \) is said to be a stronger topology than \( \mathcal{O} \).
+
+The discrete topology is the strongest topology, and the indiscrete topology is the weakest. Between these two lie various topologies of differing strength.
