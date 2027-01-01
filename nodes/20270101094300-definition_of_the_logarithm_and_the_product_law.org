@@ -1,0 +1,36 @@
+:PROPERTIES:
+:ID:       aa34516b-da4c-4f20-bf6f-4eb62c6afec9
+:END:
+#+title: Definition of the Logarithm and the Product Law
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :calculus:logarithm:integration:
+
+* Problem
+
+State the definition of \( \log x \) for a positive real number \( x \).
+Then prove that, for positive real numbers \( x, y \),
+\begin{equation*}
+\log(xy) = \log x + \log y.
+\end{equation*}
+
+* Definition
+
+For a positive real number \( x \), we define
+\begin{equation*}
+\log x = \int_1^x \frac{1}{t} \,dt.
+\end{equation*}
+
+* Proof
+
+By definition, for positive real numbers \( x, y \),
+\begin{equation*}
+\log(xy) = \int_1^{xy} \frac{1}{t} \,dt = \int_1^{x} \frac{1}{t} \,dt + \int_x^{xy} \frac{1}{t} \,dt.
+\end{equation*}
+
+In the second integral, substitute \( t = xs \). Then \( dt = x \,ds \), and \( s \) runs from \( 1 \) to \( y \). Hence
+\begin{equation*}
+\log(xy) = \int_1^x \frac{1}{t} \,dt + \int_1^y \frac{1}{s} \,ds = \log x + \log y.
+\end{equation*}
+
+This completes the proof.
