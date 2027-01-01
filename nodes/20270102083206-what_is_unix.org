@@ -1,0 +1,47 @@
+:PROPERTIES:
+:ID:       d328acd6-5a07-426d-b0a8-14baf613fd12
+:END:
+#+TITLE: What is UNIX
+#+AUTHOR: Lumo 2.0 Max
+#+DATE: 2027-01-01
+#+OPTIONS: toc:2 num:nil
+
+* Overview
+Unix is an operating system family that originated at Bell Labs in 1969,
+created by Ken Thompson, Dennis Ritchie, and colleagues (with contributions
+from others like Doug McIlroy and Brian Kernighan). It began as a small
+experimental system and grew into one of the most influential pieces of
+software ever written.
+
+* Key milestones
+- Initially written in assembly for a PDP-7, then rewritten in the *C language*
+  (1972–73), which made it portable across different hardware — a novel idea
+  at the time.
+- The Unix philosophy emerged: small, single-purpose programs that do one
+  thing well, composed together via pipes and text streams;
+  "everything is a file."
+- AT&T licensed it to universities and companies, leading to many variants
+  (BSD from Berkeley, System V from AT&T, and commercial ones like Solaris,
+  AIX, HP-UX).
+
+* Design features
+- Multiuser and multitasking
+- Hierarchical filesystem with a single root
+- A programmable command shell
+- Plain-text configuration and inter-process pipes
+- Standardized interfaces (POSIX) so programs could be portable between
+  Unix-like systems
+
+* Descendants and influence
+- *Linux* (1991) is a Unix-like kernel written from scratch, not descended
+  from AT&T code — hence "Unix-like" rather than Unix.
+- *BSD* systems (FreeBSD, OpenBSD, NetBSD) descend directly from the
+  Berkeley code.
+- *macOS* is certified as Unix (based on Darwin, which has BSD and Mach roots).
+- The influence extends into iOS, Android (Linux-based), and most internet
+  servers.
+
+* Naming note
+"UNIX" is a trademark now owned by The Open Group, which certifies compliant
+systems (Single UNIX Specification). When people say "Unix" informally, they
+usually mean the whole family of Unix-like systems — Linux included.

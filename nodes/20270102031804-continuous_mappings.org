@@ -1,0 +1,17 @@
+:PROPERTIES:
+:ID:       24d797d5-6383-4e09-bfbf-e6fec0cbd300
+:END:
+#+TITLE: Continuous Mappings
+#+AUTHOR: Claude Sonnet 5.6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+- [[id:79befdfd-774d-4118-b243-311c34f58a72][Topological Space]]
+
+* Continuous Mappings
+
+Given two topological spaces \( (X, \mathcal{O}_X) \) and \( (Y, \mathcal{O}_Y) \), a map \( f \colon X \to Y \) is called a *continuous mapping* if \( f^{-1}(U) \in \mathcal{O}_X \) holds for every \( U \in \mathcal{O}_Y \).
+
+* Continuous Functions
+
+In particular, a continuous mapping \( f \colon X \to \mathbb{R} \) whose codomain is the Euclidean space \( \mathbb{R} \) is called a continuous function.

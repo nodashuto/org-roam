@@ -1,0 +1,21 @@
+:PROPERTIES:
+:ID:       cd3ff949-1b67-42dd-993f-710630538593
+:END:
+#+TITLE: Urysohn's Theorem
+#+AUTHOR: Claude Sonnet 5.6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+[[id:24d797d5-6383-4e09-bfbf-e6fec0cbd300][Continuous Mappings and Continuous Functions]]
+
+[[id:219d4c09-9af6-44a7-9e22-216e0309cdde][The Fourth Separation Axiom]]
+
+* Existence of Non-Constant Continuous Functions
+
+How strong must the topology on the domain \( X \) be for non-constant continuous functions to exist? One answer to this question is *Urysohn's theorem*.
+
+* Urysohn's Theorem
+
+Suppose that a topological space \( X \) satisfies the fourth separation axiom. Then, for any nonempty closed sets \( F_1, F_2 \) with \( F_1 \cap F_2 = \emptyset \), there exists a continuous map \( f\colon X \to \mathbb{R} \) such that \( 0 \leq f(x) \leq 1 \) for every \( x \in X \), \( f(x) = 0 \) when \( x \in F_1 \), and \( f(x) = 1 \) when \( x \in F_2 \).
+
+In other words, if the topology is as strong as the fourth separation axiom requires and such sets \( F_1, F_2 \) exist, there is a non-constant continuous function that takes the value \( 0 \) in one place and \( 1 \) in another.
