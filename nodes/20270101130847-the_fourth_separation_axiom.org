@@ -1,0 +1,14 @@
+:PROPERTIES:
+:ID:       219d4c09-9af6-44a7-9e22-216e0309cdde
+:END:
+#+TITLE: The Fourth Separation Axiom
+#+AUTHOR: Claude Sonnet 5.6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+
+- [[id:33ebd291-d418-4571-a4e3-94d9af7c6744][Separation Axioms and Hausdorff Spaces]]
+
+* The Fourth Separation Axiom
+
+A topological space \( X \) is said to satisfy the fourth separation axiom if, for any closed sets \( F_1, F_2 \) with \( F_1 \cap F_2 = \emptyset \), there exist open sets \( U_1, U_2 \) such that \( F_1 \subset U_1 \), \( F_2 \subset U_2 \), and \( U_1 \cap U_2 = \emptyset \).

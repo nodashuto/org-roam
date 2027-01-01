@@ -26,7 +26,7 @@ Since \( \bar{v} = -v \), we have \( \overline{q v \bar{q}} = -q v \bar{q} \), s
 
 ** Kernel
 
-If \( \rho_q = I \), then \( qv = vq \) for all \( v \in \mathbb{R^3 \). Thus \( q \) lies in the center \( \mathbb{R} \) of the quaternions. Since \( |q| = 1 \), we get \( q = \pm 1 \). The converse is clear.
+If \( \rho_q = I \), then \( qv = vq \) for all \( v \in \mathbb{R}^3 \). Thus \( q \) lies in the center \( \mathbb{R} \) of the quaternions. Since \( |q| = 1 \), we get \( q = \pm 1 \). The converse is clear.
 
 ** Surjectivity
 

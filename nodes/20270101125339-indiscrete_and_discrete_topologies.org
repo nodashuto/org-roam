@@ -6,6 +6,8 @@
 #+OPTIONS: toc:nil num:t
 #+FILETAGS: :math:topology:
 
+- [[id:ae4334b8-0bd2-4e02-bb35-32a1306fa636][Neighborhood]]
+
 * Indiscrete and Discrete Topologies
 
 For a general set \( X \), the collection \( \mathcal{O} = \{ \emptyset, X \} \) is called the indiscrete topology or the trivial topology.

@@ -1,7 +1,7 @@
 :PROPERTIES:
 :ID:       b49a4cc8-e597-41ad-a238-5018fae0a9d7
 :END:
-#+title: Topological Boundary of a Subset in a Topological Space
+#+title: Boundary (Topology) 
 #+AUTHOR: Gemini
 #+OPTIONS: toc:nil num:t \n:t
 #+FILETAGS: :math:topology:

@@ -1,7 +1,7 @@
 :PROPERTIES:
 :ID:       79befdfd-774d-4118-b243-311c34f58a72
 :END:
-#+title: Definition of a Topological Space
+#+title: Topological Space
 #+AUTHOR: Claude
 #+OPTIONS: toc:nil num:t
 #+FILETAGS: :math:topology:

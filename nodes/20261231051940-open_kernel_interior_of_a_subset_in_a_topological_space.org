@@ -1,7 +1,7 @@
 :PROPERTIES:
 :ID:       525425d9-f3db-41d0-b69a-6712f17be9be
 :END:
-#+TITLE: Open Kernel (Interior) of a Subset in a Topological Space
+#+TITLE: Open Kernel, Interior (Topology) 
 #+AUTHOR: Gemini
 #+options: toc:nil \n:t num:t
 #+FILETAGS: :math:topology:

@@ -1,7 +1,7 @@
 :PROPERTIES:
 :ID:       a53df3f8-c1ba-4cf5-8fc4-e6475190033f
 :END:
-#+TITLE: Closure of a Subset in a Topological Space
+#+TITLE: Closure (Topology) 
 #+AUTHOR: Gemini
 #+OPTIONS: toc:nil num:t
 #+FILETAGS: :math:topology:

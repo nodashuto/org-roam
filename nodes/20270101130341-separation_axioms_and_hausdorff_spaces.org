@@ -1,0 +1,19 @@
+:PROPERTIES:
+:ID:       33ebd291-d418-4571-a4e3-94d9af7c6744
+:END:
+#+title: Separation Axioms and Hausdorff Spaces
+#+AUTHOR: Claude Sonnet 5.6
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+- [[id:4455843f-1876-4519-95d7-1eb6aabb0f89][Indiscrete and Discrete Topologies]]
+
+* The second separation axiom and Hausdorff Spaces
+
+The more open sets there are, the stronger the topology, and the more the points of the space tend to be separated. The various conditions concerning the strength of a topology are called the axioms of separation.
+
+Among the separation axioms, the following is particularly well known.
+
+A topological space \( X \) is said to satisfy the second separation axiom if, for any two distinct points \( x_1, x_2 \) of \( X \), there exist an open set \( U_1 \) containing \( x_1 \) and an open set \( U_2 \) containing \( x_2 \) such that \( U_1 \cap U_2 = \emptyset \). In this case, \( U_1 \) and \( U_2 \) are said to separate the two points \( x_1, x_2 \).
+
+A topological space satisfying this condition is called a Hausdorff space.
