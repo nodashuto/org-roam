@@ -1,0 +1,69 @@
+:PROPERTIES:
+:ID:       8228221a-18f6-4e2d-a703-00bf0356be48
+:END:
+#+TITLE: The Double Cover of SO(3)
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:differential_geometry:lie_groups:
+
+* Setup
+
+Regard \( S^3 \) as the group of unit quaternions \( q = w + xi + yj + zk \), and identify \( \mathbb{R}^3 \) with the space of purely imaginary quaternions. For \( q \in S^3 \), define
+\begin{equation*}
+  \rho_q(v) = q v \bar{q}, \qquad v \in \mathbb{R}^3.
+\end{equation*}
+We use the standard facts that \( SO(3) \) is a compact 3-dimensional smooth manifold and that \( P\mathbb{R}^3 = S^3/\{\pm 1\} \).
+
+* Theorem
+
+The map \( \rho : S^3 \to SO(3),\ q \mapsto \rho_q \), is a smooth double covering and a surjective group homomorphism with kernel \( \{\pm 1\} \).
+
+* Proof
+
+** Well-definedness
+
+Since \( \bar{v} = -v \), we have \( \overline{q v \bar{q}} = -q v \bar{q} \), so \( \rho_q(v) \in \mathbb{R}^3 \). Moreover, \( |q v \bar{q}| = |v| \), so \( \rho_q \in O(3) \). The function \( q \mapsto \det \rho_q \) is continuous with values in \( \{\pm 1\} \), \( S^3 \) is connected, and \( \det \rho_1 = 1 \). Hence \( \rho_q \in SO(3) \). The map \( \rho \) is smooth because its matrix entries are polynomials in \( (x, y, z, w) \), and \( \rho_{pq} = \rho_p \rho_q \).
+
+** Kernel
+
+If \( \rho_q = I \), then \( qv = vq \) for all \( v \in \mathbb{R^3 \). Thus \( q \) lies in the center \( \mathbb{R} \) of the quaternions. Since \( |q| = 1 \), we get \( q = \pm 1 \). The converse is clear.
+
+** Surjectivity
+
+By Euler's rotation theorem, every \( R \in SO(3) \) is a rotation by some angle \( \theta \) about a unit axis \( n \). Put
+\begin{equation*}
+  q = \cos \frac{\theta}{2} + n \sin \frac{\theta}{2} \in S^3.
+\end{equation*}
+Then \( \rho_q(n) = n \). For \( v \perp n \), using \( nv = n \times v = -vn \) and \( nvn = v \), we obtain
+\begin{equation*}
+  \rho_q(v) = (\cos \theta) v + (\sin \theta) \, n \times v.
+\end{equation*}
+Therefore \( \rho_q = R \).
+
+** Local diffeomorphism
+
+For \( \xi \in T_1 S^3 = \mathbb{R}^3 \),
+\begin{equation*}
+  d\rho_1(\xi)(v) = \xi v - v \xi = 2 \, \xi \times v.
+\end{equation*}
+This vanishes for all \( v \) only if \( \xi = 0 \). Hence \( d\rho_1 \) is injective, and therefore an isomorphism since both manifolds have dimension 3. Because \( \rho \) is a homomorphism, \( d\rho_q \) is an isomorphism at every \( q \). By the inverse function theorem, \( \rho \) is a local diffeomorphism.
+
+** Covering property
+
+The kernel computation shows that \( \rho^{-1}(\rho_q) = \{q, -q\} \). Let \( U = \{ p \in S^3 : |p - q| < 1 \} \). Then \( U \cap (-U) = \emptyset \), so \( \rho|_U \) is an injective local diffeomorphism, hence a diffeomorphism onto the open set \( \rho(U) \). The same holds for \( -U \), and
+\begin{equation*}
+  \rho^{-1}(\rho(U)) = U \sqcup (-U).
+\end{equation*}
+Thus \( \rho \) is a double covering. \( \square \)
+
+* Corollary
+
+\( SO(3) \) is diffeomorphic to \( P\mathbb{R}^3 \).
+
+* Proof of the Corollary
+
+Since \( \rho(q) = \rho(q') \) if and only if \( q' = \pm q \), the map \( \rho \) induces a bijection
+\begin{equation*}
+  \tilde{\rho} : P\mathbb{R}^3 \to SO(3), \qquad [q] \mapsto \rho_q.
+\end{equation*}
+The projection \( \pi : S^3 \to P\mathbb{R}^3 \) and the map \( \rho = \tilde{\rho} \circ \pi \) are local diffeomorphisms, so \( \tilde{\rho} \) is also a local diffeomorphism. A bijective local diffeomorphism is a diffeomorphism. \( \square \)

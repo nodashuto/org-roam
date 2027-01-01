@@ -1,0 +1,17 @@
+:PROPERTIES:
+:ID:       79befdfd-774d-4118-b243-311c34f58a72
+:END:
+#+title: Definition of a Topological Space
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+* Topological Spaces
+
+A topological space is a set \( X \) equipped with a family of subsets \( \mathcal{O} \subset 2^X \) satisfying the following conditions:
+
+- (i)  \( \emptyset, X \in \mathcal{O} \).
+- (ii)  If \( U_1, U_2 \in \mathcal{O} \), then \( U_1 \cap U_2 \in \mathcal{O} \).
+- (iii)  If \( U_\lambda \in \mathcal{O} \) for each element \( \lambda \in \Lambda \) of an index set \( \Lambda \), then \( \displaystyle \bigcup_{\lambda \in \Lambda} U_{\lambda} \in \mathcal{O} \).
+
+An element \( U \) of \( \mathcal{O} \) is called an open set, and \( \mathcal{O} \) is called the family of open sets.

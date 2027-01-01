@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID:       a1d9a3be-98cf-4b26-9f81-5a3cf5e0f453
+:END:
+#+title: Closed Sets
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+
+- [[id:79befdfd-774d-4118-b243-311c34f58a72][Definition of a Topological Space]]
+  
+* Closed Sets
+
+A subset \( F \subset X \) is called a closed set if its complement \( F^c \) is an open set.
+

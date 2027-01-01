@@ -1,0 +1,14 @@
+:PROPERTIES:
+:ID:       ae4334b8-0bd2-4e02-bb35-32a1306fa636
+:END:
+#+title: Neighborhood
+#+AUTHOR: Claude
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :math:topology:
+
+* Neighborhoods
+
+Let \( p \in X \) be a point of [[id:79befdfd-774d-4118-b243-311c34f58a72][a topological space]] and let \( V \subset X \) be a subset.
+If there exists an open set \( U \) such that \( p \in U \subset V \), then \( V \) is called a neighborhood of \( p \).
+
+
