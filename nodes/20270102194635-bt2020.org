@@ -1,0 +1,20 @@
+:PROPERTIES:
+:ID:       5e2a8db1-10c4-4c9e-ab92-63e5650d9bee
+:END:
+#+TITLE: What is BT.2020?
+#+AUTHOR: Lumo
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :television:broadcasting:colorimetry:video:standards:
+
+* Overview
+BT.2020 (formally ITU-R Recommendation BT.2020) is the international standard for ultra-high-definition television (UHDTV): the technical blueprint for 4K and 8K video production and international programme exchange. It was published by the ITU Radiocommunication Sector in 2012, under the title "Parameter values for ultra-high definition television systems for production and international programme exchange."
+
+* Technical parameters
+- *Resolution and frame rate:* 3840x2160 (4K UHD) or 7680x4320 (8K), progressive scan, at 24/25/30/50/60/100/120 fps.
+- *Color primaries:* a much wider color gamut than BT.709 (HD). It covers roughly 75% of the CIE 1931 color space, versus about 36% for BT.709, giving significantly more saturated reds and greens.
+- *Bit depth:* 10-bit or 12-bit per channel.
+- *Transfer characteristics:* includes the BT.2020 transfer function. The perceptual quantizer (PQ) and hybrid log-gamma (HLG) curves later specified in BT.2100 are defined within BT.2020 primaries.
+- *Aspect ratio:* 16:9.
+
+* Practical usage
+"BT.2020" most often appears as a *color space label* on displays, players, and video files. HDR formats such as HDR10, HDR10+, Dolby Vision, and HLG all use BT.2020 color primaries as their container gamut, even though most consumer televisions reproduce only a portion of it. In other words, BT.2020 serves as the outer color boundary of the standard rather than a gamut every display is expected to fully cover.
