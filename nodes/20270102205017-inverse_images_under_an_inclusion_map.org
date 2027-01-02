@@ -1,0 +1,45 @@
+:PROPERTIES:
+:ID:       e24fb7eb-680e-4e4d-8b79-95142de042ae
+:END:
+#+TITLE: Inverse Images under an Inclusion Map
+#+AUTHOR: Gemini, Lumo 2.0 Max
+#+OPTIONS: toc:nil num:t
+#+FILETAGS: :topology:math:
+
+* Inverse image under an inclusion map
+
+For an inclusion map \( \operatorname{inc} \colon A \to X \) and a subset \( U \subset X \), the
+inverse image (the preimage) is
+
+\begin{equation*}
+\operatorname{inc}^{-1}(U) = A \cap U.
+\end{equation*}
+
+
+** Verification
+By the definition of the preimage:
+
+\begin{equation*}
+\operatorname{inc}^{-1}(U) = \{ a \in A \mid \operatorname{inc}(a) \in U \} = \{ a \in A \mid a \in U \} = A \cap U.
+\end{equation*}
+
+
+* Example: Subspace Topology
+
+Let \(X\) be a topological space with topology \(\mathcal{T}_X\), and let \(A \subset X\) be a subspace equipped with the subspace topology
+
+\begin{equation*}
+\mathcal{T}_A = \{ A \cap U \mid U \in \mathcal{T}_X \}.
+\end{equation*}
+
+Using an open set \(U\) of \(X\), an open set in the subspace topology on \(A\) can be written as \(A \cap U\). Using the inclusion map \(\operatorname{inc} \colon A \to X\), this can be expressed as
+
+\begin{equation*}
+A \cap U = \operatorname{inc}^{-1}(U).
+\end{equation*}
+
+* Topological Consequences
+
+1. *Continuity of \(\operatorname{inc}\):* For every open set \(U \in \mathcal{T}_X\), we have \(\operatorname{inc}^{-1}(U) = A \cap U \in \mathcal{T}_A\), so \(\operatorname{inc}\) is automatically continuous.
+2. *Initial (Coarsest) Topology:* \(\mathcal{T}_A\) is the smallest topology on \(A\) making \(\operatorname{inc}\) continuous. Equivalently, for any topological space \(Y\) and map \(f \colon Y \to A\), the composition \(\operatorname{inc} \circ f \colon Y \to X\) is continuous if and only if \(f\) is continuous.
+3. *Arbitrary Subsets:* The identity \(\operatorname{inc}^{-1}(U) = A \cap U\) holds for arbitrary subsets \(U \subset X\); openness of \(U\) is only required to conclude that \(\operatorname{inc}^{-1}(U)\) is open in \(A\).
